@@ -1,0 +1,998 @@
+{
+  "categories": [
+    {
+      "id": "open_games",
+      "nameEn": "Open Games (1.e4 e5)",
+      "nameFa": "بازی‌های باز (1.e4 e5)",
+      "descriptionEn": "Classical double king's pawn battles rich in rapid development, central tension, and sharp tactical motifs.",
+      "descriptionFa": "نبردهای کلاسیک پیاده شاه با گسترش سریع سوارها، تنش مرکزی و الگوهای تاکتیکی تند.",
+      "representativeMoves": "1.e4 e5",
+      "sortOrder": 1
+    },
+    {
+      "id": "semi_open",
+      "nameEn": "Semi-Open Games",
+      "nameFa": "بازی‌های نیمه‌باز",
+      "descriptionEn": "Asymmetrical responses to 1.e4—Sicilian, French, Caro-Kann, Scandinavian—creating unbalanced tactical battlegrounds.",
+      "descriptionFa": "پاسخ‌های نامتقارن به 1.e4 مانند سیسیلی، فرانسوی، کارو-کان و اسکاندیناوی با میدان‌های نبرد نامتعادل.",
+      "representativeMoves": "1.e4 c5 / e6 / c6",
+      "sortOrder": 2
+    },
+    {
+      "id": "closed_games",
+      "nameEn": "Closed Games (1.d4 d5)",
+      "nameFa": "بازی‌های بسته (1.d4 d5)",
+      "descriptionEn": "Strategic queen's pawn structures featuring Queen's Gambit, Slav, and Colle systems with hidden tactical strikes.",
+      "descriptionFa": "ساختارهای راهبردی پیاده وزیر شامل گامبی وزیر، اسلاو و سیستم کول با ضربات تاکتیکی پنهان.",
+      "representativeMoves": "1.d4 d5",
+      "sortOrder": 3
+    },
+    {
+      "id": "semi_closed",
+      "nameEn": "Semi-Closed Games",
+      "nameFa": "بازی‌های نیمه‌بسته",
+      "descriptionEn": "Dynamic asymmetrical counters to 1.d4 other than 1...d5, including the Dutch, Benoni, and Trompowsky.",
+      "descriptionFa": "ضدحمله‌های پویای نامتقارن در برابر 1.d4 به جز 1...d5 از جمله هلندی، بنونی و ترومپوفسکی.",
+      "representativeMoves": "1.d4 f5 / c5",
+      "sortOrder": 4
+    },
+    {
+      "id": "indian_defenses",
+      "nameEn": "Indian Defenses",
+      "nameFa": "دفاع‌های هندی",
+      "descriptionEn": "Hypermodern defenses with 1...Nf6 controlling the center from afar—Nimzo-Indian, King's Indian, Grünfeld, and Catalan.",
+      "descriptionFa": "دفاع‌های هایپرمودرن با 1...Nf6 برای کنترل مرکز از راه دور؛ نیمزو-هندی، هندی شاه، گرونفلد و کاتالان.",
+      "representativeMoves": "1.d4 Nf6",
+      "sortOrder": 5
+    },
+    {
+      "id": "flank_openings",
+      "nameEn": "Flank Openings",
+      "nameFa": "گشایش‌های جناحی",
+      "descriptionEn": "Flexible wing openings like the English, Réti, Bird's, and Larsen's that transpose into lethal flank traps.",
+      "descriptionFa": "گشایش‌های منعطف جناحی مانند انگلیسی، رتی، برد و لارسن که به تله‌های مرگبار جناحی می‌انجامند.",
+      "representativeMoves": "1.c4 / 1.Nf3 / 1.f4",
+      "sortOrder": 6
+    },
+    {
+      "id": "gambits",
+      "nameEn": "Gambits",
+      "nameFa": "گامبی‌ها",
+      "descriptionEn": "Bold material sacrifices for lead in development, open lines, and devastating king-hunt traps.",
+      "descriptionFa": "قربانی‌های جسورانه مهره برای برتری گسترش، خطوط باز و تله‌های کوبنده شکار شاه.",
+      "representativeMoves": "2.f4 / 2.c4 e5 / 3.c3",
+      "sortOrder": 7
+    },
+    {
+      "id": "special_openings",
+      "nameEn": "Other Special Openings",
+      "nameFa": "سایر گشایش‌های ویژه",
+      "descriptionEn": "Unorthodox, surprise, and foundational openings—Scholar's, Fool's, Polish, Grob, Owen's, and Nimzowitsch.",
+      "descriptionFa": "گشایش‌های نامتعارف، غافلگیرکننده و پایه‌ای شامل مات چوپان، مات احمق، لهستانی، گراب، اوون و نیمزوویچ.",
+      "representativeMoves": "1.b4 / 1.g4 / 1.e4 b6",
+      "sortOrder": 8
+    }
+  ],
+  "openings": [
+    {
+      "id": "ruy_lopez",
+      "categoryId": "open_games",
+      "ecoCode": "C60–C99",
+      "nameEn": "Ruy Lopez (Spanish Opening)",
+      "nameFa": "گشایش روی لوپز (اسپانیایی)",
+      "historyEn": "Named after 16th-century Spanish bishop Ruy López de Segura (1561), this opening has been a cornerstone of World Championship chess for over 450 years.",
+      "historyFa": "این گشایش به افتخار اسقف اسپانیایی قرن شانزدهم روی لوپز د سگورا (۱۵۶۱) نام‌گذاری شده و بیش از ۴۵۰ سال ستون مسابقات قهرمانی جهان بوده است.",
+      "descriptionEn": "White immediately pressures the knight defending e5, aiming for enduring central control and kingside initiative while Black fights for active counterplay.",
+      "descriptionFa": "سفید بلافاصله به اسب مدافع خانه e5 فشار می‌آورد تا کنترل بلندمدت مرکز و ابتکار عمل جناح شاه را به دست گیرد.",
+      "strategicIdeasEn": "Undermine Black's e5 stronghold, build a c3-d4 pawn center, and maneuver the b1-knight via d2-f1-g3 toward the kingside.",
+      "strategicIdeasFa": "تضعیف پایگاه e5 سیاه، ساختن مرکز پیاده‌ای c3-d4 و مانور اسب b1 از مسیر d2-f1-g3 به سوی جناح شاه.",
+      "mainMoves": "1.e4 e5 2.Nf3 Nc6 3.Bb5",
+      "variations": [
+        {"nameEn": "Morphy Defense", "nameFa": "دفاع مورفی", "moves": "3...a6 4.Ba4 Nf6"},
+        {"nameEn": "Noah's Ark Trap Line", "nameFa": "شاخه تله کشتی نوح", "moves": "3...a6 4.Ba4 d6 5.d4 b5 6.Bb3 Nxd4"},
+        {"nameEn": "Berlin / Mortimer Defense", "nameFa": "دفاع برلین / مورتیمر", "moves": "3...Nf6 4.d3 Ne7"},
+        {"nameEn": "Open Variation (Tarrasch)", "nameFa": "واریانت باز (تاراش)", "moves": "3...a6 4.Ba4 Nf6 5.O-O Nxe4"},
+        {"nameEn": "Marshall Attack", "nameFa": "حمله مارشال", "moves": "8.c3 d5"}
+      ],
+      "difficulty": "INTERMEDIATE"
+    },
+    {
+      "id": "italian_game",
+      "categoryId": "open_games",
+      "ecoCode": "C50–C59",
+      "nameEn": "Italian Game",
+      "nameFa": "گشایش ایتالیایی",
+      "historyEn": "Documented in the Göttingen manuscript (c. 1490) and perfected by Greco, Polerio, and Steinitz, the Italian Game is the oldest recorded opening.",
+      "historyFa": "ثبت‌شده در دست‌نوشته گوتینگن (حدود ۱۴۹۰) و تکامل‌یافته توسط گرکو، پولریو و اشتاینیتس؛ کهن‌ترین گشایش ثبت‌شده شطرنج است.",
+      "descriptionEn": "White targets the vulnerable f7 square directly with Bc4, leading either to sharp gambits and knight sacrifices or rich positional maneuvering.",
+      "descriptionFa": "سفید با فیل c4 مستقیماً خانه آسیب‌پذیر f7 را نشانه می‌گیرد که به قربانی‌های تند یا نبردهای پوزیسیونی غنی می‌انجامد.",
+      "strategicIdeasEn": "Control d5, pressure f7, castle quickly, and strike in the center with c3 and d4.",
+      "strategicIdeasFa": "کنترل d5، فشار بر f7، قلعه سریع و ضربه در مرکز با c3 و d4.",
+      "mainMoves": "1.e4 e5 2.Nf3 Nc6 3.Bc4",
+      "variations": [
+        {"nameEn": "Two Knights Defense", "nameFa": "دفاع دو اسب", "moves": "3...Nf6"},
+        {"nameEn": "Fried Liver Attack", "nameFa": "حمله جگر سرخ‌شده", "moves": "3...Nf6 4.Ng5 d5 5.exd5 Nxd5 6.Nxf7"},
+        {"nameEn": "Traxler Counterattack", "nameFa": "ضدحمله تراکسلر", "moves": "3...Nf6 4.Ng5 Bc5"},
+        {"nameEn": "Giuoco Piano", "nameFa": "جووکو پیانو (بازی آرام)", "moves": "3...Bc5 4.c3 Nf6 5.d4"},
+        {"nameEn": "Blackburne Shilling Gambit", "nameFa": "گامبی بلکبرن شیلینگ", "moves": "3...Bc5 4.Nxe5?! Qg5"}
+      ],
+      "difficulty": "BEGINNER"
+    },
+    {
+      "id": "scotch_game",
+      "categoryId": "open_games",
+      "ecoCode": "C44–C45",
+      "nameEn": "Scotch Game",
+      "nameFa": "گشایش اسکاتلندی",
+      "historyEn": "Popularized during the 1824 correspondence match between Edinburgh and London, and revived at the highest level by Garry Kasparov.",
+      "historyFa": "در مسابقه مکاتبه‌ای ادینبورگ و لندن در سال ۱۸۲۴ مشهور شد و توسط گری کاسپاروف در بالاترین سطح احیا گردید.",
+      "descriptionEn": "White challenges Black's center immediately on move 3 with d4, avoiding the long theoretical paths of the Ruy Lopez.",
+      "descriptionFa": "سفید در حرکت سوم بلافاصله با d4 مرکز سیاه را به چالش می‌کشد و از مسیرهای طولانی تئوری اسپانیایی پرهیز می‌کند.",
+      "strategicIdeasEn": "Open central files early, seize space with e5 or Nb3, and exploit Black's uncastled king if Black gets greedy.",
+      "strategicIdeasFa": "گشودن ستون‌های مرکزی در آغاز بازی، تصرف فضا و مجازات طمع سیاه در مرکز.",
+      "mainMoves": "1.e4 e5 2.Nf3 Nc6 3.d4",
+      "variations": [
+        {"nameEn": "Classical Variation", "nameFa": "واریانت کلاسیک", "moves": "3...exd4 4.Nxd4 Bc5"},
+        {"nameEn": "Scotch Gambit", "nameFa": "گامبی اسکاتلندی", "moves": "3...exd4 4.Bc4"},
+        {"nameEn": "Göring Gambit", "nameFa": "گامبی گورینگ", "moves": "3...exd4 4.c3"}
+      ],
+      "difficulty": "BEGINNER"
+    },
+    {
+      "id": "petrov_defense",
+      "categoryId": "open_games",
+      "ecoCode": "C42–C43",
+      "nameEn": "Petrov's Defense",
+      "nameFa": "دفاع پتروف (روسی)",
+      "historyEn": "Analyzed extensively by Russian master Alexander Petrov in the mid-19th century, renowned for solidity yet hiding deadly symmetrical traps.",
+      "historyFa": "توسط استاد روسی الکساندر پتروف در میانه قرن نوزدهم تحلیل شد؛ دفاعی محکم که تله‌های مرگبار تقارنی در دل دارد.",
+      "descriptionEn": "Black counterattacks e4 immediately instead of defending e5, punishing careless copycat moves by either side.",
+      "descriptionFa": "سیاه به جای دفاع از e5 بلافاصله به e4 حمله می‌کند و تقلید بی‌دقت حرکات را به شدت تنبیه می‌کند.",
+      "strategicIdeasEn": "Symmetry must be broken at the right moment; White aims for rapid central pressure along the e-file.",
+      "strategicIdeasFa": "تقارن باید در لحظه مناسب شکسته شود؛ سفید در ستون e فشار می‌آورد.",
+      "mainMoves": "1.e4 e5 2.Nf3 Nf6",
+      "variations": [
+        {"nameEn": "Classical 3.Nxe5", "nameFa": "کلاسیک 3.Nxe5", "moves": "3.Nxe5 d6 4.Nf3 Nxe4"},
+        {"nameEn": "Cochrane Gambit", "nameFa": "گامبی کاکرین", "moves": "3.Nxe5 d6 4.Nxf7"},
+        {"nameEn": "Damiano's Copycat Trap", "nameFa": "تله تقلید داميانو", "moves": "3.Nxe5 Nxe4? 4.Qe2"}
+      ],
+      "difficulty": "BEGINNER"
+    },
+    {
+      "id": "philidor_defense",
+      "categoryId": "open_games",
+      "ecoCode": "C41",
+      "nameEn": "Philidor Defense",
+      "nameFa": "دفاع فیلیدور",
+      "historyEn": "Named after 18th-century French master François-André Danican Philidor, who championed pawn structure over pure piece play.",
+      "historyFa": "نام‌گذاری‌شده به افتخار استاد فرانسوی قرن هجدهم فرانسوا-آندره فیلیدور که بر اهمیت ساختار پیاده‌ای تأکید داشت.",
+      "descriptionEn": "Black solidly reinforces e5 with d6, though cramping the f8-bishop and inviting tactical combinations on f7 if careless.",
+      "descriptionFa": "سیاه با d6 پیاده e5 را محکم می‌کند اما مسیر فیل f8 را می‌بندد و در صورت بی‌دقتی در خانه f7 آسیب‌پذیر می‌شود.",
+      "strategicIdeasEn": "White builds a broad d4-e4 center and exploits the pin/diagonal toward f7; Black seeks counterplay via ...Nf6 and ...Be7.",
+      "strategicIdeasFa": "سفید مرکز گسترده d4-e4 می‌سازد و قطر a2-g8 را هدف می‌گیرد.",
+      "mainMoves": "1.e4 e5 2.Nf3 d6",
+      "variations": [
+        {"nameEn": "Légal's Mate Setup", "nameFa": "آرایش مات لگال", "moves": "3.Bc4 Bg4 4.Nc3"},
+        {"nameEn": "Hanham Variation", "nameFa": "واریانت هانهام", "moves": "3.d4 Nf6 4.Nc3 Nbd7"},
+        {"nameEn": "Philidor Countergambit", "nameFa": "ضدگامبی فیلیدور", "moves": "3.d4 f5"}
+      ],
+      "difficulty": "BEGINNER"
+    },
+    {
+      "id": "vienna_game",
+      "categoryId": "open_games",
+      "ecoCode": "C25–C29",
+      "nameEn": "Vienna Game",
+      "nameFa": "گشایش وینی",
+      "historyEn": "Developed in Vienna in the mid-19th century by Carl Hamppe and Wilhelm Steinitz as a flexible prelude to f4.",
+      "historyFa": "در میانه قرن نوزدهم در وین توسط کارل هامپه و ویلهلم اشتاینیتس به عنوان مقدمه‌ای منعطف برای حرکت f4 توسعه یافت.",
+      "descriptionEn": "White develops Nc3 before Nf3, keeping the f-pawn free to advance and setting wicked tactical traps against natural Black moves.",
+      "descriptionFa": "سفید پیش از Nf3 اسب وزیر را به c3 می‌آورد تا پیاده f آزاد بماند و تله‌های تاکتیکی تیز ایجاد کند.",
+      "strategicIdeasEn": "Strike with f4, control d5, and launch rapid kingside attacks with Bc4 and Qg4.",
+      "strategicIdeasFa": "ضربه با f4، کنترل d5 و حمله سریع جناح شاه با Bc4 و Qg4.",
+      "mainMoves": "1.e4 e5 2.Nc3",
+      "variations": [
+        {"nameEn": "Vienna Gambit", "nameFa": "گامبی وین", "moves": "2...Nf6 3.f4"},
+        {"nameEn": "Frankenstein-Dracula", "nameFa": "فرانکنشتاین-دراکولا", "moves": "2...Nf6 3.Bc4 Nxe4"},
+        {"nameEn": "Copycat Trap", "nameFa": "تله تقلیدی وین", "moves": "2...Nc6 3.Bc4 Bc5 4.Qg4"}
+      ],
+      "difficulty": "INTERMEDIATE"
+    },
+    {
+      "id": "four_knights",
+      "categoryId": "open_games",
+      "ecoCode": "C46–C49",
+      "nameEn": "Four Knights Game",
+      "nameFa": "گشایش چهار اسب",
+      "historyEn": "A classical favorite of Rubinstein, Nimzowitsch, and Janowski where symmetrical development conceals sharp tactical counterstrikes.",
+      "historyFa": "از گشایش‌های کلاسیک محبوب روبینشتاین و نیمزوویچ که پشت ظاهر متقارن خود ضربات تاکتیکی تندی پنهان دارد.",
+      "descriptionEn": "Both sides rapidly develop their knights before committing bishops or central pawn breaks.",
+      "descriptionFa": "هر دو طرف پیش از حرکت فیل‌ها یا شکست‌های مرکزی، اسب‌های خود را به سرعت گسترش می‌دهند.",
+      "strategicIdeasEn": "Break symmetry with Bb5 or d4; Black can spring dynamic traps like Rubinstein's ...Nd4.",
+      "strategicIdeasFa": "شکستن تقارن با Bb5 یا d4؛ سیاه می‌تواند با ...Nd4 تله‌های پویا بچیند.",
+      "mainMoves": "1.e4 e5 2.Nf3 Nc6 3.Nc3 Nf6",
+      "variations": [
+        {"nameEn": "Spanish Four Knights", "nameFa": "چهار اسب اسپانیایی", "moves": "4.Bb5"},
+        {"nameEn": "Rubinstein Countergambit", "nameFa": "ضدگامبی روبینشتاین", "moves": "4.Bb5 Nd4"},
+        {"nameEn": "Scotch Four Knights", "nameFa": "چهار اسب اسکاتلندی", "moves": "4.d4"}
+      ],
+      "difficulty": "BEGINNER"
+    },
+    {
+      "id": "bishops_opening",
+      "categoryId": "open_games",
+      "ecoCode": "C23–C24",
+      "nameEn": "Bishop's Opening",
+      "nameFa": "گشایش فیل",
+      "historyEn": "Analyzed by Luis Ramírez de Lucena (1497) and favored by Philidor and modern Grandmasters to sidestep Petroff theory.",
+      "historyFa": "تحلیل‌شده توسط لوسنا (۱۴۹۷) و مورد علاقه فیلیدور و استادبزرگان مدرن برای پرهیز از تئوری پتروف.",
+      "descriptionEn": "White puts immediate pressure on f7 without blocking the f-pawn, inviting sharp gambits like the Urusov.",
+      "descriptionFa": "سفید بدون مسدود کردن پیاده f به خانه f7 فشار می‌آورد و راه را برای گامبی‌هایی چون اوروسوف باز می‌کند.",
+      "strategicIdeasEn": "Target f7 early, transition into Vienna or Urusov Gambits, and exploit pinned knights.",
+      "strategicIdeasFa": "هدف‌گیری زودهنگام f7 و انتقال به گامبی اوروسوف یا وین.",
+      "mainMoves": "1.e4 e5 2.Bc4",
+      "variations": [
+        {"nameEn": "Berlin Defense", "nameFa": "دفاع برلین در گشایش فیل", "moves": "2...Nf6"},
+        {"nameEn": "Urusov Gambit", "nameFa": "گامبی اوروسوف", "moves": "2...Nf6 3.d4 exd4 4.Nf3"},
+        {"nameEn": "Boden-Kieseritzky Gambit", "nameFa": "گامبی بودن-کیزریتسکی", "moves": "2...Nf6 3.Nf3 Nxe4 4.Nc3"}
+      ],
+      "difficulty": "INTERMEDIATE"
+    },
+    {
+      "id": "ponziani_opening",
+      "categoryId": "open_games",
+      "ecoCode": "C44",
+      "nameEn": "Ponziani Opening",
+      "nameFa": "گشایش پونزیانی",
+      "historyEn": "Named after 18th-century Italian master Domenico Lorenzo Ponziani (1769), famous for tricky central queen sorties.",
+      "historyFa": "به نام استاد ایتالیایی قرن هجدهم دومنیکو لورنزو پونزیانی (۱۷۶۹) نام‌گذاری شده و به خروج‌های فریبنده وزیر مشهور است.",
+      "descriptionEn": "White prepares 4.d4 with 3.c3, setting subtle traps along the a4-e8 diagonal and against overextended Black pieces.",
+      "descriptionFa": "سفید با 3.c3 خود را برای 4.d4 آماده می‌کند و تله‌های ظریفی روی قطر a4-e8 می‌چیند.",
+      "strategicIdeasEn": "Build an unchallenged e4-d4 center while keeping Qa4+ pins ready.",
+      "strategicIdeasFa": "ساختن مرکز مستحکم e4-d4 همراه با تهدید کیش و آچمز Qa4+.",
+      "mainMoves": "1.e4 e5 2.Nf3 Nc6 3.c3",
+      "variations": [
+        {"nameEn": "Jaenisch Counterattack", "nameFa": "ضدحمله یانیش", "moves": "3...Nf6 4.d4 Nxe4"},
+        {"nameEn": "Steinitz / Vukovic Line", "nameFa": "شاخه اشتاینیتس / ووکوویچ", "moves": "3...d5 4.Qa4"}
+      ],
+      "difficulty": "INTERMEDIATE"
+    },
+    {
+      "id": "sicilian_defense",
+      "categoryId": "semi_open",
+      "ecoCode": "B20–B99",
+      "nameEn": "Sicilian Defense",
+      "nameFa": "دفاع سیسیلی",
+      "historyEn": "First recorded by Pietro Carrera in 1617 and championed by Fischer, Kasparov, and Tal, the Sicilian is the sharpest and most popular answer to 1.e4.",
+      "historyFa": "نخستین بار توسط پیترو کاررا در ۱۶۱۷ ثبت شد و توسط فیشر، کاسپاروف و تال به اوج رسید؛ تیزترین و محبوب‌ترین دفاع در برابر 1.e4.",
+      "descriptionEn": "Black fights asymmetrically for the d4 square from the flank, creating fierce opposite-side castling attacks and tactical traps.",
+      "descriptionFa": "سیاه به صورت نامتقارن از جناح وزیر با خانه d4 می‌جنگد و حملات قلعه‌های ناهمجهت و تله‌های تاکتیکی تند پدید می‌آورد.",
+      "strategicIdeasEn": "White attacks on the kingside using open lines and sacrifices on d5/e6/f5; Black counterattacks on the semi-open c-file.",
+      "strategicIdeasFa": "سفید در جناح شاه حمله می‌کند و سیاه در ستون نیمه‌باز c ضدحمله می‌زند.",
+      "mainMoves": "1.e4 c5",
+      "variations": [
+        {"nameEn": "Open Sicilian / Najdorf", "nameFa": "سیسیلی باز / نایدورف", "moves": "2.Nf3 d6 3.d4 cxd4 4.Nxd4 Nf6 5.Nc3 a6"},
+        {"nameEn": "Dragon Variation", "nameFa": "واریانت اژدها", "moves": "5...g6"},
+        {"nameEn": "Alapin (c3) Variation", "nameFa": "واریانت آلاپین", "moves": "2.c3"},
+        {"nameEn": "Canal-Sokolsky Attack", "nameFa": "حمله کانال-سوکولسکی", "moves": "2.Nf3 d6 3.Bb5+"},
+        {"nameEn": "Smith-Morra Siberian Line", "nameFa": "شاخه سیبری اسمیت-مورا", "moves": "2.d4 cxd4 3.c3 dxc3 4.Nxc3 Nc6"}
+      ],
+      "difficulty": "INTERMEDIATE"
+    },
+    {
+      "id": "french_defense",
+      "categoryId": "semi_open",
+      "ecoCode": "C00–C19",
+      "nameEn": "French Defense",
+      "nameFa": "دفاع فرانسوی",
+      "historyEn": "Named after the 1834 Paris vs. London correspondence match, the French Defense is renowned for rigid pawn chains and sudden tactical blows.",
+      "historyFa": "به افتخار مسابقه مکاتبه‌ای پاریس و لندن (۱۸۳۴) نام‌گذاری شده و به زنجیره‌های پیاده‌ای محکم و ضربات ناگهانی مشهور است.",
+      "descriptionEn": "Black prepares ...d5 safely behind e6, fighting White's space advantage with ...c5 and ...f6 breaks while avoiding traps on the light squares.",
+      "descriptionFa": "سیاه با e6 از d5 پشتیبانی می‌کند و با ضربات ...c5 و ...f6 برتری فضای سفید را به چالش می‌کشد.",
+      "strategicIdeasEn": "White attacks the kingside via e5 and Qg4; Black undermines d4 and targets the base of White's pawn chain.",
+      "strategicIdeasFa": "سفید در جناح شاه با e5 و Qg4 حمله می‌کند و سیاه پایه زنجیره d4 را هدف می‌گیرد.",
+      "mainMoves": "1.e4 e6 2.d4 d5",
+      "variations": [
+        {"nameEn": "Winawer Variation", "nameFa": "واریانت ویناور", "moves": "3.Nc3 Bb4"},
+        {"nameEn": "Classical / Alekhine-Chatard", "nameFa": "کلاسیک / آلخین-شاتار", "moves": "3.Nc3 Nf6 4.Bg5 Be7 5.e5 Nfd7 6.h4"},
+        {"nameEn": "Tarrasch Variation", "nameFa": "واریانت تاراش", "moves": "3.Nd2"},
+        {"nameEn": "Advance (Milner-Barry)", "nameFa": "پیشروی (میلنر-بری)", "moves": "3.e5 c5 4.c3 Nc6 5.Nf3 Qb6 6.Bd3"}
+      ],
+      "difficulty": "INTERMEDIATE"
+    },
+    {
+      "id": "caro_kann",
+      "categoryId": "semi_open",
+      "ecoCode": "B10–B19",
+      "nameEn": "Caro-Kann Defense",
+      "nameFa": "دفاع کارو-کان",
+      "historyEn": "Analyzed by Horatio Caro and Marcus Kann in 1886, prized by Capablanca, Petrosian, and Karpov for its rock-solid structure.",
+      "historyFa": "در سال ۱۸۸۶ توسط هوراسیو کارو و مارکوس کان تحلیل شد و مورد علاقه کاپابلانکا، پتروسیان و کارپوف بود.",
+      "descriptionEn": "Black prepares ...d5 with 1...c6 so the c8-bishop stays outside the pawn chain, though premature ...Nd7/Qg4/Qd6 moves invite famous mates.",
+      "descriptionFa": "سیاه با 1...c6 زمینه ...d5 را فراهم می‌کند تا فیل c8 بیرون از زنجیره بماند؛ اما برخی حرکات بی‌احتیاط به مات‌های مشهور می‌انجامد.",
+      "strategicIdeasEn": "Contest the d5 square cleanly while avoiding e-file smothered mates and f7 sacrifices.",
+      "strategicIdeasFa": "رقابت سالم برای خانه d5 همراه با پرهیز از مات خفه در ستون e و قربانی‌های f7.",
+      "mainMoves": "1.e4 c6 2.d4 d5",
+      "variations": [
+        {"nameEn": "Classical / Smothered Line", "nameFa": "کلاسیک / شاخه مات خفه", "moves": "3.Nc3 dxe4 4.Nxe4 Nd7"},
+        {"nameEn": "Panov-Botvinnik Attack", "nameFa": "حمله پانوف-بتوینیک", "moves": "3.exd5 cxd5 4.c4"},
+        {"nameEn": "Advance Variation", "nameFa": "واریانت پیشروی", "moves": "3.e5 Bf5"}
+      ],
+      "difficulty": "BEGINNER"
+    },
+    {
+      "id": "scandinavian_defense",
+      "categoryId": "semi_open",
+      "ecoCode": "B01",
+      "nameEn": "Scandinavian Defense",
+      "nameFa": "دفاع اسکاندیناوی",
+      "historyEn": "Recorded in the 1475 poem Scachs d'amor—the oldest surviving modern chess game—and analyzed by Scandinavian masters in the late 19th century.",
+      "historyFa": "ثبت‌شده در منظومه ۱۴۷۵ (کهن‌ترین بازی مدرن شطرنج) و تحلیل‌شده توسط استادان اسکاندیناوی در اواخر قرن نوزدهم.",
+      "descriptionEn": "Black immediately challenges e4 with 1...d5, leading to sharp early queen or knight skirmishes full of development traps.",
+      "descriptionFa": "سیاه بلافاصله در حرکت اول با 1...d5 به پیاده e4 یورش می‌برد که به نبردهای زودهنگام و تله‌های گسترش می‌انجامد.",
+      "strategicIdeasEn": "White tries to gain tempos on Black's early queen or hang on to extra pawns cautiously; Black develops quickly with ...Bg4 and ...O-O-O.",
+      "strategicIdeasFa": "سفید به دنبال گرفتن تمپ از وزیر سیاه است و سیاه با ...Bg4 و قلعه بزرگ به سرعت گسترش می‌یابد.",
+      "mainMoves": "1.e4 d5 2.exd5",
+      "variations": [
+        {"nameEn": "Modern 2...Nf6", "nameFa": "مدرن 2...Nf6", "moves": "2.exd5 Nf6"},
+        {"nameEn": "Queen 2...Qxd5", "nameFa": "وزیر 2...Qxd5", "moves": "2.exd5 Qxd5 3.Nc3 Qa5"},
+        {"nameEn": "Portuguese Gambit", "nameFa": "گامبی پرتغالی", "moves": "2.exd5 Nf6 3.d4 Bg4"}
+      ],
+      "difficulty": "BEGINNER"
+    },
+    {
+      "id": "alekhine_defense",
+      "categoryId": "semi_open",
+      "ecoCode": "B02–B05",
+      "nameEn": "Alekhine's Defense",
+      "nameFa": "دفاع آلخین",
+      "historyEn": "Introduced into master play by World Champion Alexander Alekhine at Budapest 1921, embodying hypermodern provocation.",
+      "historyFa": "توسط قهرمان جهان الکساندر آلخین در بوداپست ۱۹۲۱ معرفی شد و نماد تحریک هایپرمودرن است.",
+      "descriptionEn": "Black lures White's central pawns forward to overextend them, while White seeks devastating tactical attacks before Black consolidates.",
+      "descriptionFa": "سیاه پیاده‌های سفید را به پیشروی بیش از حد وسوسه می‌کند تا بعداً آن‌ها را هدف بگیرد، در حالی که سفید به دنبال حمله سریع است.",
+      "strategicIdeasEn": "Attack the overextended pawn center with ...d6 and ...c5, or punish passive knight retreats with e6/f4.",
+      "strategicIdeasFa": "حمله به مرکز پیشرفته با ...d6 و ...c5 یا تنبیه عقب‌نشینی‌های منفعل اسب.",
+      "mainMoves": "1.e4 Nf6",
+      "variations": [
+        {"nameEn": "Four Pawns Attack", "nameFa": "حمله چهار پیاده", "moves": "2.e5 Nd5 3.d4 d6 4.c4 Nb6 5.f4"},
+        {"nameEn": "Chase Variation", "nameFa": "واریانت تعقیب", "moves": "2.e5 Nd5 3.c4 Nb6 4.c5"}
+      ],
+      "difficulty": "INTERMEDIATE"
+    },
+    {
+      "id": "pirc_modern",
+      "categoryId": "semi_open",
+      "ecoCode": "B06–B09",
+      "nameEn": "Pirc & Modern Defense",
+      "nameFa": "دفاع پیرک و مدرن",
+      "historyEn": "Named after Slovenian GM Vasja Pirc, allowing White an impressive pawn center in exchange for dark-square fianchetto counterplay.",
+      "historyFa": "به نام استادبزرگ اسلوونیایی واسیا پیرک؛ به سفید مرکز قدرتمند می‌دهد در ازای ضدحمله فیل جناح شاه.",
+      "descriptionEn": "Black fianchettoes g7 and attacks White's center later, but careless setups fall victim to sudden e5 breakthroughs or h4-h5 storms.",
+      "descriptionFa": "سیاه فیل را در g7 جای می‌دهد و دیرتر به مرکز حمله می‌کند، اما چیدمان بی‌دقت در برابر e5 یا هجوم h4-h5 آسیب‌پذیر است.",
+      "strategicIdeasEn": "Strike at the center with e5 or Bh6+h4-h5 before Black can undermine d4.",
+      "strategicIdeasFa": "ضربه در مرکز با e5 یا Bh6 و h4-h5 پیش از آنکه سیاه خانه d4 را سست کند.",
+      "mainMoves": "1.e4 d6 2.d4 Nf6 3.Nc3 g6",
+      "variations": [
+        {"nameEn": "Austrian Attack", "nameFa": "حمله اتریشی", "moves": "4.f4 Bg7 5.Nf3"},
+        {"nameEn": "150 Attack", "nameFa": "حمله ۱۵۰", "moves": "4.Be3 c6 5.Qd2"}
+      ],
+      "difficulty": "INTERMEDIATE"
+    },
+    {
+      "id": "queens_gambit_declined",
+      "categoryId": "closed_games",
+      "ecoCode": "D30–D69",
+      "nameEn": "Queen's Gambit Declined",
+      "nameFa": "گامبی وزیر پذیرفته‌نشده",
+      "historyEn": "A centerpiece of classical chess played in the 1927 Capablanca–Alekhine match and countless world title battles.",
+      "historyFa": "ستون شطرنج کلاسیک در مسابقه قهرمانی جهان ۱۹۲۷ کاپابلانکا–آلخین و ده‌ها نبرد تاریخی دیگر.",
+      "descriptionEn": "Black holds the d5 outpost solidly with 2...e6, creating classic pins on the d8-queen and traps around d5 and Bb4+.",
+      "descriptionFa": "سیاه با 2...e6 خانه d5 را محکم نگه می‌دارد که آچمزهای کلاسیک روی وزیر d8 و تله‌های مشهور پیرامون d5 را می‌سازد.",
+      "strategicIdeasEn": "Exploit the pin on f6, watch for the Elephant Trap on d5, and prepare minority attacks or e4 breaks.",
+      "strategicIdeasFa": "بهره‌برداری از آچمز اسب f6، مراقبت از تله فیل در d5 و آماده‌سازی شکست e4.",
+      "mainMoves": "1.d4 d5 2.c4 e6",
+      "variations": [
+        {"nameEn": "Orthodox Defense", "nameFa": "دفاع ارتدوکس", "moves": "3.Nc3 Nf6 4.Bg5 Be7"},
+        {"nameEn": "Cambridge Springs", "nameFa": "کمبریج اسپرینگز", "moves": "4...Nbd7 5.Nf3 c6 6.e3 Qa5"},
+        {"nameEn": "Tarrasch Defense", "nameFa": "دفاع تاراش", "moves": "3.Nc3 c5"}
+      ],
+      "difficulty": "INTERMEDIATE"
+    },
+    {
+      "id": "queens_gambit_accepted",
+      "categoryId": "closed_games",
+      "ecoCode": "D20–D29",
+      "nameEn": "Queen's Gambit Accepted",
+      "nameFa": "گامبی وزیر پذیرفته‌شده",
+      "historyEn": "Dating back to the Göttingen manuscript (1490), QGA teaches why defending a gambit pawn recklessly on c4 leads to disaster.",
+      "historyFa": "با پیشینه‌ای از ۱۴۹۰، این گشایش نشان می‌دهد چرا دفاع حریصانه از پیاده c4 به فاجعه می‌انجامد.",
+      "descriptionEn": "Black surrenders the center temporarily with 2...dxc4 to achieve free piece development—provided Black does not cling to the pawn with ...b5.",
+      "descriptionFa": "سیاه موقتاً مرکز را با 2...dxc4 رها می‌کند تا سوارهایش را آزاد کند؛ به شرط آنکه با ...b5 به پیاده نچسبد.",
+      "strategicIdeasEn": "White punishes greedy ...b5 defenses along the a1-h8 diagonal with a4 and Qf3.",
+      "strategicIdeasFa": "سفید دفاع حریصانه ...b5 را روی قطر a1-h8 با حرکات a4 و Qf3 تنبیه می‌کند.",
+      "mainMoves": "1.d4 d5 2.c4 dxc4",
+      "variations": [
+        {"nameEn": "3.e3 Greed Trap", "nameFa": "تله طمع 3.e3", "moves": "3.e3 b5? 4.a4"},
+        {"nameEn": "Classical 3.Nf3", "nameFa": "کلاسیک 3.Nf3", "moves": "3.Nf3 Nf6 4.e3 e6"}
+      ],
+      "difficulty": "BEGINNER"
+    },
+    {
+      "id": "slav_defense",
+      "categoryId": "closed_games",
+      "ecoCode": "D10–D19",
+      "nameEn": "Slav & Semi-Slav Defense",
+      "nameFa": "دفاع اسلاو و نیمه‌اسلاو",
+      "historyEn": "Honed by Slavic masters Chigorin, Alapin, and Alekhine, combining solid d5 support with dynamic ...Bf5 and ...dxc4 counters.",
+      "historyFa": "پرداخت‌شده توسط استادان اسلاو چون چیگورین، آلاپین و آلخین؛ ترکیبی از پشتیبانی d5 و ضدحمله‌های پویا.",
+      "descriptionEn": "Black supports d5 with 2...c6 without locking in the light-squared bishop, though symmetrical traps and countergambits abound.",
+      "descriptionFa": "سیاه با 2...c6 از d5 دفاع می‌کند بدون آنکه فیل سفیدرو را حبس کند، هرچند تله‌های تقارنی و ضدگامبی فراوانی دارد.",
+      "strategicIdeasEn": "Guard against c6/b7 weaknesses after ...Bf5 and sharp ...e5/e4 thrusts.",
+      "strategicIdeasFa": "مراقبت از ضعف‌های c6 و b7 پس از ...Bf5 و پیشروی‌های تند مرکزی.",
+      "mainMoves": "1.d4 d5 2.c4 c6",
+      "variations": [
+        {"nameEn": "Main Line Slav", "nameFa": "شاخه اصلی اسلاو", "moves": "3.Nf3 Nf6 4.Nc3 dxc4"},
+        {"nameEn": "Slav Winawer Countergambit", "nameFa": "ضدگامبی ویناور اسلاو", "moves": "3.Nc3 e5"},
+        {"nameEn": "Exchange Slav", "nameFa": "اسلاو تعویضی", "moves": "3.cxd5 cxd5"}
+      ],
+      "difficulty": "INTERMEDIATE"
+    },
+    {
+      "id": "london_colle",
+      "categoryId": "closed_games",
+      "ecoCode": "D00–D05",
+      "nameEn": "London & Colle Systems",
+      "nameFa": "سیستم‌های لندن و کول",
+      "historyEn": "Named after the 1922 London tournament and Belgian master Edgard Colle, beloved by club players and GMs alike.",
+      "historyFa": "نام‌گذاری‌شده به یاد تورنمنت ۱۹۲۲ لندن و استاد بلژیکی ادگار کول؛ محبوب بازیکنان باشگاهی و استادبزرگان.",
+      "descriptionEn": "Reliable pyramid systems (d4-e3-c3-Nf3-Bf4/Bd3) that hide vicious kingside attacks like the Greek Gift and queen traps on b6.",
+      "descriptionFa": "ساختارهای هرمی مطمئن که حملات تند جناح شاه مانند هدیه یونانی و تله‌های خانه b6 را پنهان می‌کنند.",
+      "strategicIdeasEn": "Watch for ...Qb6 hitting b2, or unleash Bxh7+ sacrifices once Black castles kingside.",
+      "strategicIdeasFa": "هوشیاری در برابر ...Qb6 روی b2 یا اجرای قربانی Bxh7+ پس از قلعه شاه سیاه.",
+      "mainMoves": "1.d4 d5 2.Nf3 Nf6 3.Bf4",
+      "variations": [
+        {"nameEn": "Classical London", "nameFa": "لندن کلاسیک", "moves": "3.Bf4 c5 4.e3 Nc6 5.c3 Qb6"},
+        {"nameEn": "Jobava London", "nameFa": "جوباوا لندن", "moves": "2.Nc3 Nf6 3.Bf4"},
+        {"nameEn": "Colle-Zukertort", "nameFa": "کول-زوکرتورت", "moves": "3.e3 e6 4.Bd3 c5 5.b3"}
+      ],
+      "difficulty": "BEGINNER"
+    },
+    {
+      "id": "veresov_torre",
+      "categoryId": "closed_games",
+      "ecoCode": "D01–D03",
+      "nameEn": "Torre & Veresov Attacks",
+      "nameFa": "حمله توره و ورسوف",
+      "historyEn": "Championed by Mexican prodigy Carlos Torre Repetto and Soviet master Gavriil Veresov for immediate kingside pin pressure.",
+      "historyFa": "پرداخت‌شده توسط کارلوس توره مکزیکی و گاورییل ورسوف برای ایجاد فشار فوری آچمز در جناح شاه.",
+      "descriptionEn": "White plays an early Bg5 pinning Nf6, setting dangerous traps if Black tries to chase the bishop carelessly with ...h6 and ...g5.",
+      "descriptionFa": "سفید با Bg5 زودهنگام اسب f6 را آچمز می‌کند و در صورت تعقیب بی‌محابای فیل با ...h6 و ...g5 تله می‌چیند.",
+      "strategicIdeasEn": "Punish premature ...Ne4 or ...g5 advances with Bxf6 and Ne5/Qh5 tactics.",
+      "strategicIdeasFa": "تنبیه پیشروی‌های عجولانه ...Ne4 یا ...g5 با ضربات Bxf6 و Qh5.",
+      "mainMoves": "1.d4 d5 2.Nc3 Nf6 3.Bg5",
+      "variations": [
+        {"nameEn": "Richter-Veresov", "nameFa": "ریشتر-ورسوف", "moves": "2.Nc3 Nf6 3.Bg5"},
+        {"nameEn": "Torre Attack", "nameFa": "حمله توره", "moves": "2.Nf3 Nf6 3.Bg5"}
+      ],
+      "difficulty": "INTERMEDIATE"
+    },
+    {
+      "id": "dutch_defense",
+      "categoryId": "semi_closed",
+      "ecoCode": "A80–A99",
+      "nameEn": "Dutch Defense",
+      "nameFa": "دفاع هلندی",
+      "historyEn": "Introduced by Elias Stein in 1789 and played by Alekhine, Botvinnik, and Nakamura to avoid symmetrical 1.d4 play.",
+      "historyFa": "در ۱۷۸۹ توسط الیاس استاین معرفی شد و توسط آلخین، بتوینیک و ناکامورا برای دوری از بازی‌های متقارن به کار رفت.",
+      "descriptionEn": "Black immediately stakes a claim on e4 with 1...f5, weakening the e8-h5 diagonal in exchange for aggressive kingside play.",
+      "descriptionFa": "سیاه با 1...f5 کنترل e4 را هدف می‌گیرد اما قطر e8-h5 را در برابر حمله به جناح شاه تضعیف می‌کند.",
+      "strategicIdeasEn": "White exploits the weakened e8-h5 diagonal with e4 gambits and Bg5/Qh5; Black builds a Stonewall or Leningrad fianchetto.",
+      "strategicIdeasFa": "سفید از قطر تضعیف‌شده e8-h5 با گامبی e4 و Qh5 بهره می‌برد.",
+      "mainMoves": "1.d4 f5",
+      "variations": [
+        {"nameEn": "Staunton Gambit", "nameFa": "گامبی استانتون", "moves": "2.e4 fxe4 3.Nc3"},
+        {"nameEn": "Hopton Attack", "nameFa": "حمله هاپتون", "moves": "2.Bg5"},
+        {"nameEn": "Leningrad Dutch", "nameFa": "هلندی لنینگراد", "moves": "2.c4 Nf6 3.g3 g6"}
+      ],
+      "difficulty": "INTERMEDIATE"
+    },
+    {
+      "id": "benoni_defense",
+      "categoryId": "semi_closed",
+      "ecoCode": "A60–A79",
+      "nameEn": "Benoni Defense",
+      "nameFa": "دفاع بنونی",
+      "historyEn": "Named 'Son of Sorrow' in Hebrew by Aaron Reinganum (1825) and transformed into a razor-sharp weapon by Mikhail Tal.",
+      "historyFa": "در ۱۸۲۵ نام‌گذاری شد و توسط میخائیل تال به یکی از تیزترین سلاح‌های ضد 1.d4 تبدیل گردید.",
+      "descriptionEn": "Black creates an asymmetrical pawn structure with ...c5 and ...e6, inviting fierce tactical races between White's e4-e5 break and Black's ...b5.",
+      "descriptionFa": "سیاه با ...c5 ساختاری نامتقارن می‌سازد و مسابقه‌ای تند میان شکست e4-e5 سفید و ...b5 سیاه آغاز می‌شود.",
+      "strategicIdeasEn": "Watch for White's Flick-Knife f4-Bb5+ and e5 breakthroughs against Black's uncastled king.",
+      "strategicIdeasFa": "هوشیاری در برابر حمله چاقوکش f4-Bb5+ و شکست‌های e5 سفید.",
+      "mainMoves": "1.d4 Nf6 2.c4 c5 3.d5 e6",
+      "variations": [
+        {"nameEn": "Modern Benoni", "nameFa": "بنونی مدرن", "moves": "4.Nc3 exd5 5.cxd5 d6"},
+        {"nameEn": "Taimanov Flick-Knife", "nameFa": "چاقوکش تایمانوف", "moves": "6.e4 g6 7.f4 Bg7 8.Bb5+"}
+      ],
+      "difficulty": "ADVANCED"
+    },
+    {
+      "id": "trompowsky_attack",
+      "categoryId": "semi_closed",
+      "ecoCode": "A45",
+      "nameEn": "Trompowsky Attack",
+      "nameFa": "حمله ترومپوفسکی",
+      "historyEn": "Named after Brazilian champion Octávio Trompowsky and popularized by Julian Hodgson and Magnus Carlsen.",
+      "historyFa": "به افتخار قهرمان برزیلی اکتاویو ترومپوفسکی نام‌گذاری شده و توسط هاجسون و کارلسن محبوب شد.",
+      "descriptionEn": "White plays 2.Bg5 directly against 1...Nf6, dodging standard Indian theory and springing nasty early e4/Nc3 traps.",
+      "descriptionFa": "سفید در حرکت دوم با 2.Bg5 از تئوری معمول دفاع‌های هندی دوری می‌کند و تله‌های زودهنگام e4/Nc3 می‌سازد.",
+      "strategicIdeasEn": "Punish ...Ne4 or ...c5 with sharp queen checks on a4/d5 or doubled f6 pawns.",
+      "strategicIdeasFa": "تنبیه حرکات عجولانه ...Ne4 یا ...c5 با کیش‌های تیز وزیر.",
+      "mainMoves": "1.d4 Nf6 2.Bg5",
+      "variations": [
+        {"nameEn": "2...Ne4 Classical", "nameFa": "کلاسیک 2...Ne4", "moves": "2...Ne4 3.Bf4"},
+        {"nameEn": "Raptor Variation", "nameFa": "واریانت رپتور", "moves": "2...Ne4 3.h4"}
+      ],
+      "difficulty": "INTERMEDIATE"
+    },
+    {
+      "id": "nimzo_indian",
+      "categoryId": "indian_defenses",
+      "ecoCode": "E20–E59",
+      "nameEn": "Nimzo-Indian Defense",
+      "nameFa": "دفاع نیمزو-هندی",
+      "historyEn": "Created by hypermodern pioneer Aron Nimzowitsch, widely regarded as Black's most respected defense to 1.d4.",
+      "historyFa": "ابداع پیشگام هایپرمودرن آرون نیمزوویچ؛ معتبرترین و محکم‌ترین دفاع سیاه در برابر 1.d4.",
+      "descriptionEn": "Black pins the c3-knight immediately with ...Bb4 to prevent e4 and create structural imbalances full of tactical nuances.",
+      "descriptionFa": "سیاه با ...Bb4 اسب c3 را آچمز می‌کند تا از e4 جلوگیری کرده و نامتعادلی‌های ساختاری پر از ظرافت‌های تاکتیکی بسازد.",
+      "strategicIdeasEn": "Exploit pins along the a5-e1 diagonal, central ...c5/...d5 counterblows, and the c3/a4 weaknesses.",
+      "strategicIdeasFa": "بهره‌برداری از آچمز قطر a5-e1 و ضربات متقابل ...c5 و ...d5.",
+      "mainMoves": "1.d4 Nf6 2.c4 e6 3.Nc3 Bb4",
+      "variations": [
+        {"nameEn": "Rubinstein System", "nameFa": "سیستم روبینشتاین", "moves": "4.e3"},
+        {"nameEn": "Sämisch Variation", "nameFa": "واریانت زمیش", "moves": "4.a3 Bxc3+ 5.bxc3"},
+        {"nameEn": "Classical 4.Qc2", "nameFa": "کلاسیک 4.Qc2", "moves": "4.Qc2"}
+      ],
+      "difficulty": "ADVANCED"
+    },
+    {
+      "id": "kings_indian",
+      "categoryId": "indian_defenses",
+      "ecoCode": "E60–E99",
+      "nameEn": "King's Indian Defense",
+      "nameFa": "دفاع هندی شاه",
+      "historyEn": "Weapon of choice for Bronstein, Tal, Fischer, and Kasparov when playing for a full point with the Black pieces.",
+      "historyFa": "سلاح برگزیده برونشتاین، تال، فیشر و کاسپاروف هنگام بازی برای برد با مهره سیاه.",
+      "descriptionEn": "Black concedes central space early, fianchettoes g7, and launches a ferocious ...e5/...f5 kingside pawn storm.",
+      "descriptionFa": "سیاه در آغاز فضای مرکز را می‌سپارد، فیل را در g7 می‌نشاند و طوفان پیاده‌ای ...e5 و ...f5 را به راه می‌اندازد.",
+      "strategicIdeasEn": "Watch for tactics on the long h8-a1 diagonal (Nxe4/Ng4) and central traps against White's d4-e4 duo.",
+      "strategicIdeasFa": "تله‌های قطر بزرگ h8-a1 و ضربات تاکتیکی بر مرکز d4-e4 سفید.",
+      "mainMoves": "1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.e4 d6",
+      "variations": [
+        {"nameEn": "Classical Variation", "nameFa": "واریانت کلاسیک", "moves": "5.Nf3 O-O 6.Be2 e5"},
+        {"nameEn": "Sämisch Variation", "nameFa": "واریانت زمیش", "moves": "5.f3"},
+        {"nameEn": "Four Pawns Attack", "nameFa": "حمله چهار پیاده", "moves": "5.f4"}
+      ],
+      "difficulty": "INTERMEDIATE"
+    },
+    {
+      "id": "grunfeld_defense",
+      "categoryId": "indian_defenses",
+      "ecoCode": "D70–D99",
+      "nameEn": "Grünfeld Defense",
+      "nameFa": "دفاع گرونفلد",
+      "historyEn": "Introduced by Ernst Grünfeld in 1922 to beat Alekhine, becoming a staple of Kasparov, Karpov, and Svidler.",
+      "historyFa": "توسط ارنست گرونفلد در ۱۹۲۲ برای شکست آلخین معرفی شد و به سلاح همیشگی کاسپاروف و سویدلر تبدیل گردید.",
+      "descriptionEn": "Black strikes immediately at White's center with 3...d5, letting White build a huge pawn center only to shred it with piece pressure.",
+      "descriptionFa": "سیاه با 3...d5 به مرکز سفید حمله می‌کند و با فشار سوارها و قطر g7-a1 آن را در هم می‌شکند.",
+      "strategicIdeasEn": "Attack d4 along the a1-h8 diagonal and set traps with ...Qa5+, ...c5, and ...Bg4.",
+      "strategicIdeasFa": "فشار بر d4 از قطر بزرگ و چیدن تله با ...Qa5+ و ...c5.",
+      "mainMoves": "1.d4 Nf6 2.c4 g6 3.Nc3 d5",
+      "variations": [
+        {"nameEn": "Exchange Variation", "nameFa": "واریانت تعویضی", "moves": "4.cxd5 Nxd5 5.e4"},
+        {"nameEn": "Russian System", "nameFa": "سیستم روسی", "moves": "4.Nf3 Bg7 5.Qb3"}
+      ],
+      "difficulty": "ADVANCED"
+    },
+    {
+      "id": "queens_indian",
+      "categoryId": "indian_defenses",
+      "ecoCode": "E10–E19",
+      "nameEn": "Queen's Indian & Bogo-Indian",
+      "nameFa": "هندی وزیر و بوگو-هندی",
+      "historyEn": "Pioneered by Nimzowitsch and Bogoljubow as flexible hypermodern controls over the e4 square.",
+      "historyFa": "ابداع‌شده توسط نیمزوویچ و بوگولیوبوف برای کنترل هایپرمودرن خانه e4.",
+      "descriptionEn": "After 1.d4 Nf6 2.c4 e6 3.Nf3, Black controls e4 with ...b6 or checks with ...Bb4+, hiding subtle traps on the a8-h1 diagonal.",
+      "descriptionFa": "پس از 3.Nf3، سیاه با ...b6 یا ...Bb4+ خانه e4 را کنترل می‌کند که تله‌های ظریفی در قطر بزرگ دارد.",
+      "strategicIdeasEn": "Watch for discovered attacks on the long diagonal and d5/e4 pawn breaks.",
+      "strategicIdeasFa": "مراقبت از حملات برملا روی قطر بزرگ و شکست‌های d5 و e4.",
+      "mainMoves": "1.d4 Nf6 2.c4 e6 3.Nf3 b6",
+      "variations": [
+        {"nameEn": "Petrosian System", "nameFa": "سیستم پتروسیان", "moves": "4.a3"},
+        {"nameEn": "Fianchetto Main Line", "nameFa": "شاخه اصلی فیانکتو", "moves": "4.g3 Bb7"}
+      ],
+      "difficulty": "INTERMEDIATE"
+    },
+    {
+      "id": "catalan_opening",
+      "categoryId": "indian_defenses",
+      "ecoCode": "E00–E09",
+      "nameEn": "Catalan Opening",
+      "nameFa": "گشایش کاتالان",
+      "historyEn": "Named by Savielly Tartakower at the 1929 Barcelona tournament, now one of the deadliest elite weapons.",
+      "historyFa": "نام‌گذاری‌شده توسط تارتاکوور در تورنمنت بارسلونا ۱۹۲۹؛ امروزه از مرگبارترین سلاح‌های سطح بالا است.",
+      "descriptionEn": "White combines 1.d4 and 2.c4 with a kingside fianchetto Bg2, turning the g2-bishop into a laser aimed at Black's queenside.",
+      "descriptionFa": "سفید ساختار گامبی وزیر را با فیانکتو Bg2 ترکیب می‌کند تا فیل g2 چون لیزری جناح وزیر سیاه را نشانه بگیرد.",
+      "strategicIdeasEn": "Regain c4 safely while keeping crushing pressure along the h1-a8 diagonal.",
+      "strategicIdeasFa": "بازپس‌گیری پیاده c4 همراه با فشار خردکننده در قطر h1-a8.",
+      "mainMoves": "1.d4 Nf6 2.c4 e6 3.g3 d5 4.Bg2",
+      "variations": [
+        {"nameEn": "Open Catalan", "nameFa": "کاتالان باز", "moves": "4...dxc4 5.Nf3"},
+        {"nameEn": "Closed Catalan", "nameFa": "کاتالان بسته", "moves": "4...Be7 5.Nf3 O-O"}
+      ],
+      "difficulty": "ADVANCED"
+    },
+    {
+      "id": "english_opening",
+      "categoryId": "flank_openings",
+      "ecoCode": "A10–A39",
+      "nameEn": "English Opening",
+      "nameFa": "گشایش انگلیسی",
+      "historyEn": "Named after Howard Staunton's English style in the 1840s and mastered by Botvinnik, Kasparov, and Carlsen.",
+      "historyFa": "برگرفته از سبک هوارد استانتون در دهه ۱۸۴۰ و به اوج رسیده توسط بتوینیک و کارلسن.",
+      "descriptionEn": "White opens with 1.c4 to control d5 from the flank, often creating a Reversed Sicilian with an extra tempo.",
+      "descriptionFa": "سفید با 1.c4 از جناح بر d5 مسلط می‌شود و اغلب ساختار سیسیلی معکوس با یک تمپ اضافه می‌سازد.",
+      "strategicIdeasEn": "Fianchetto g2, pressure d5, and exploit premature Black central pushes.",
+      "strategicIdeasFa": "قرار دادن فیل در g2، فشار بر d5 و بهره‌برداری از پیشروی‌های عجولانه سیاه.",
+      "mainMoves": "1.c4",
+      "variations": [
+        {"nameEn": "Reversed Sicilian", "nameFa": "سیسیلی معکوس", "moves": "1...e5"},
+        {"nameEn": "Symmetrical English", "nameFa": "انگلیسی متقارن", "moves": "1...c5"},
+        {"nameEn": "Mikenas-Carls", "nameFa": "میکناس-کارلس", "moves": "1...Nf6 2.Nc3 e6 3.e4"}
+      ],
+      "difficulty": "INTERMEDIATE"
+    },
+    {
+      "id": "reti_opening",
+      "categoryId": "flank_openings",
+      "ecoCode": "A04–A09",
+      "nameEn": "Réti Opening",
+      "nameFa": "گشایش رتی",
+      "historyEn": "Pioneered by Richard Réti in the 1920s, famously used to defeat Capablanca's undefeated streak in 1924.",
+      "historyFa": "ابداع‌شده توسط ریشارد رتی در دهه ۱۹۲۰ که با آن نوار شکست‌ناپذیری کاپابلانکا را در ۱۹۲۴ قطع کرد.",
+      "descriptionEn": "White develops 1.Nf3 and challenges 1...d5 with 2.c4, undermining Black's center hypermodernly.",
+      "descriptionFa": "سفید با 1.Nf3 و سپس 2.c4 مرکز سیاه را به سبک هایپرمودرن به چالش می‌کشد.",
+      "strategicIdeasEn": "Punish Black's attempt to hold d4 with ...c5 or ...e6 via b4, Qa4+, and Ne5.",
+      "strategicIdeasFa": "تنبیه تلاش سیاه برای حفظ پیاده d4 با حرکات b4، Qa4+ و Ne5.",
+      "mainMoves": "1.Nf3 d5 2.c4",
+      "variations": [
+        {"nameEn": "Réti Advance", "nameFa": "پیشروی رتی", "moves": "2...d4 3.b4"},
+        {"nameEn": "Réti Accepted", "nameFa": "رتی پذیرفته‌شده", "moves": "2...dxc4"}
+      ],
+      "difficulty": "INTERMEDIATE"
+    },
+    {
+      "id": "birds_opening",
+      "categoryId": "flank_openings",
+      "ecoCode": "A02–A03",
+      "nameEn": "Bird's Opening",
+      "nameFa": "گشایش برد",
+      "historyEn": "Named after 19th-century English master Henry Edward Bird, featuring an asymmetrical Dutch-in-reverse battle for e5.",
+      "historyFa": "به نام استاد انگلیسی قرن نوزدهم هنری ادوارد برد؛ نبردی نامتقارن شبیه هلندی معکوس برای تصرف e5.",
+      "descriptionEn": "1.f4 fights immediately for e5, but exposes White's king to From's Gambit (1...e5) and lethal early mate threats.",
+      "descriptionFa": "1.f4 برای کنترل e5 می‌جنگد اما شاه سفید را در برابر گامبی فروم (1...e5) و تهدیدهای مات زودهنگام آسیب‌پذیر می‌کند.",
+      "strategicIdeasEn": "Control e5 with Bb2/Nf3, while defending the vulnerable e1-h4 diagonal carefully.",
+      "strategicIdeasFa": "کنترل e5 با Bb2/Nf3 همراه با مراقبت شدید از قطر آسیب‌پذیر e1-h4.",
+      "mainMoves": "1.f4",
+      "variations": [
+        {"nameEn": "From's Gambit", "nameFa": "گامبی فروم", "moves": "1...e5 2.fxe5 d6"},
+        {"nameEn": "Dutch Classical", "nameFa": "شاخه کلاسیک", "moves": "1...d5 2.Nf3"}
+      ],
+      "difficulty": "INTERMEDIATE"
+    },
+    {
+      "id": "larsen_attack",
+      "categoryId": "flank_openings",
+      "ecoCode": "A01",
+      "nameEn": "Nimzowitsch-Larsen Attack",
+      "nameFa": "حمله نیمزوویچ-لارسن",
+      "historyEn": "Championed by Aron Nimzowitsch and Bent Larsen, placing a sniper bishop on b2 aimed straight at Black's kingside.",
+      "historyFa": "مورد علاقه نیمزوویچ و بنت لارسن؛ استقرار فیل تک‌تیرانداز در b2 به سوی جناح شاه حریف.",
+      "descriptionEn": "1.b3 prepares Bb2 to pressure e5 and g7 from afar, hiding dangerous battery traps with e3/Qh5 or f4.",
+      "descriptionFa": "1.b3 فیل را در b2 مستقر می‌کند تا از دور بر e5 و g7 فشار بیاورد و تله‌های باتری بسازد.",
+      "strategicIdeasEn": "Control dark squares (e5, f6, g7) with Bb2 and coordinate Nf3/f4.",
+      "strategicIdeasFa": "تسلط بر خانه‌های سیاه (e5، f6، g7) با Bb2 و هماهنگی با Nf3 و f4.",
+      "mainMoves": "1.b3",
+      "variations": [
+        {"nameEn": "Modern Variation", "nameFa": "واریانت مدرن", "moves": "1...e5 2.Bb2 Nc6"},
+        {"nameEn": "Classical 1...d5", "nameFa": "کلاسیک 1...d5", "moves": "1...d5 2.Bb2"}
+      ],
+      "difficulty": "BEGINNER"
+    },
+    {
+      "id": "kings_gambit",
+      "categoryId": "gambits",
+      "ecoCode": "C30–C39",
+      "nameEn": "King's Gambit",
+      "nameFa": "گامبی شاه",
+      "historyEn": "The soul of the Romantic Era of chess (Anderssen, Morphy, Spassky), offering the f-pawn on move 2 for explosive open lines.",
+      "historyFa": "روح دوران رمانتیک شطرنج (آندرسن، مورفی، اسپاسکی)؛ قربانی پیاده f در حرکت دوم برای گشودن خطوط و حمله طوفانی.",
+      "descriptionEn": "White sacrifices a flank pawn to deflect ...e5, build a strong center with d4, and storm the f7 square along the half-open f-file.",
+      "descriptionFa": "سفید پیاده جناح شاه را قربانی می‌دهد تا پیاده e5 را منحرف کند، مرکز قدرتمند بسازد و بر ستون نیمه‌باز f یورش ببرد.",
+      "strategicIdeasEn": "Rapidly develop Nf3, Bc4, castle kingside, and launch piece sacrifices on f7—as seen in the Muzio and Double Muzio Gambits.",
+      "strategicIdeasFa": "گسترش سریع Nf3 و Bc4، قلعه شاه و قربانی‌های پیاپی بر f7 مانند گامبی موزیو و دابل موزیو.",
+      "mainMoves": "1.e4 e5 2.f4",
+      "variations": [
+        {"nameEn": "King's Gambit Accepted", "nameFa": "گامبی شاه پذیرفته‌شده", "moves": "2...exf4"},
+        {"nameEn": "King's Gambit Declined", "nameFa": "گامبی شاه پذیرفته‌نشده", "moves": "2...Bc5"},
+        {"nameEn": "Falkbeer Countergambit", "nameFa": "ضدگامبی فالکبیر", "moves": "2...d5"},
+        {"nameEn": "Muzio Gambit", "nameFa": "گامبی موزیو", "moves": "2...exf4 3.Nf3 g5 4.Bc4 g4 5.O-O"},
+        {"nameEn": "Double Muzio Gambit", "nameFa": "دابل موزیو گامبی", "moves": "5.O-O gxf3 6.Qxf3 Qf6 7.e5 Qxe5 8.Bxf7+"},
+        {"nameEn": "Kieseritzky & Allgaier", "nameFa": "کیزریتسکی و آلگایر", "moves": "3.Nf3 g5 4.h4 g4 5.Ne5/Ng5"},
+        {"nameEn": "Cunningham Defense", "nameFa": "دفاع کانینگهام", "moves": "2...exf4 3.Nf3 Be7"}
+      ],
+      "difficulty": "INTERMEDIATE"
+    },
+    {
+      "id": "englund_gambit",
+      "categoryId": "gambits",
+      "ecoCode": "A40",
+      "nameEn": "Englund Gambit",
+      "nameFa": "گامبی انگلوند",
+      "historyEn": "Named after Swedish master Fritz Englund (1932), infamous in rapid and blitz for its sneaky queen-and-bishop mating traps.",
+      "historyFa": "به نام استاد سوئدی فریتز انگلوند (۱۹۳۲)؛ بدنام و مرگبار در شطرنج سریع به خاطر تله‌های وزیر و فیل.",
+      "descriptionEn": "Black sacrifices the e-pawn on move 1 against 1.d4 to provoke White into overdefending e5 and falling into back-rank traps.",
+      "descriptionFa": "سیاه در حرکت نخست پیاده e را قربانی می‌دهد تا سفید را با دفاع افراطی از e5 به دام مات عرض آخر بکشاند.",
+      "strategicIdeasEn": "Attack e5 with ...Nc6 and ...Qe7, then use ...Qb4+ forks and ...Bb4 pins.",
+      "strategicIdeasFa": "حمله به e5 با ...Nc6 و ...Qe7 و چنگال ...Qb4+ همراه با آچمز ...Bb4.",
+      "mainMoves": "1.d4 e5 2.dxe5 Nc6",
+      "variations": [
+        {"nameEn": "Main Trap (3...Qe7)", "nameFa": "تله اصلی (3...Qe7)", "moves": "3.Nf3 Qe7 4.Bf4 Qb4+"},
+        {"nameEn": "Hartlaub-Charlick Gambit", "nameFa": "گامبی هارتلاوب-چارلیک", "moves": "2.dxe5 d6"}
+      ],
+      "difficulty": "BEGINNER"
+    },
+    {
+      "id": "budapest_gambit",
+      "categoryId": "gambits",
+      "ecoCode": "A51–A52",
+      "nameEn": "Budapest Gambit",
+      "nameFa": "گامبی بوداپست",
+      "historyEn": "Popularized in Budapest 1916–1918 and used by Tartakower and Mamedyarov, famous for its lightning-fast smothered mate.",
+      "historyFa": "در بوداپست ۱۹۱۶–۱۹۱۸ مشهور شد و توسط تارتاکوور و ممدیاروف به کار رفت؛ نامدار به مات خفه برق‌آسا.",
+      "descriptionEn": "Black offers a pawn on move 2 with 2...e5, aiming to regain it quickly while setting traps on e5 and d3.",
+      "descriptionFa": "سیاه با 2...e5 پیاده می‌بخشد تا با پس‌گرفتن سریع آن، تله‌های مرگباری در خانه d3 و مرکز بچیند.",
+      "strategicIdeasEn": "Harass White's center with ...Ng4 and ...Bc5, eyeing the classic ...Nd3# smothered mate.",
+      "strategicIdeasFa": "آزار مرکز سفید با ...Ng4 و ...Bc5 و چشم دوختن به مات خفه ...Nd3#.",
+      "mainMoves": "1.d4 Nf6 2.c4 e5",
+      "variations": [
+        {"nameEn": "Adler / Kieninger Line", "nameFa": "شاخه کینینگر", "moves": "3.dxe5 Ng4 4.Bf4 Nc6 5.Nf3 Bb4+"},
+        {"nameEn": "Fajarowicz Variation", "nameFa": "واریانت فاخاروویچ", "moves": "3.dxe5 Ne4"}
+      ],
+      "difficulty": "INTERMEDIATE"
+    },
+    {
+      "id": "albin_countergambit",
+      "categoryId": "gambits",
+      "ecoCode": "D08–D09",
+      "nameEn": "Albin Countergambit",
+      "nameFa": "ضدگامبی آلبین",
+      "historyEn": "Introduced by Adolf Albin in 1893 against Emanuel Lasker, home to the celebrated Lasker Trap featuring a knight underpromotion.",
+      "historyFa": "توسط آدولف آلبین در ۱۸۹۳ برابر امانوئل لاسکر معرفی شد؛ خاستگاه تله مشهور لاسکر با ترفیع پیاده به اسب.",
+      "descriptionEn": "Black answers the Queen's Gambit directly with 2...e5, driving a wedge into d4 and creating fierce kingside tactical strikes.",
+      "descriptionFa": "سیاه گامبی وزیر را با 2...e5 پاسخ می‌دهد و پیاده d4 را چون گوه در قلب سفید فرو می‌برد.",
+      "strategicIdeasEn": "Use the d4 pawn to restrict c3, attack on the e1-a5 diagonal with ...Bb4+, and watch for ...fxg1=N+.",
+      "strategicIdeasFa": "محدود کردن c3 با پیاده d4 و حمله روی قطر e1-a5 با ...Bb4+.",
+      "mainMoves": "1.d4 d5 2.c4 e5",
+      "variations": [
+        {"nameEn": "Lasker Trap", "nameFa": "تله لاسکر", "moves": "3.dxe5 d4 4.e3 Bb4+ 5.Bd2 dxe3"}
+      ],
+      "difficulty": "INTERMEDIATE"
+    },
+    {
+      "id": "danish_gambit",
+      "categoryId": "gambits",
+      "ecoCode": "C21",
+      "nameEn": "Danish Gambit",
+      "nameFa": "گامبی دانمارکی",
+      "historyEn": "Analyzed by Danish master Martin Severin From (1867), sacrificing two pawns to unleash twin bishops sweeping both diagonals.",
+      "historyFa": "تحلیل‌شده توسط مارتین سورین فروم دانمارکی (۱۸۶۷)؛ قربانی دو پیاده برای رهاسازی دو فیل مرگبار روی دو قطر.",
+      "descriptionEn": "White sacrifices d4 and b2 in rapid succession for overwhelming piece activity against f7 and g7.",
+      "descriptionFa": "سفید پیاده‌های d4 و b2 را پیاپی قربانی می‌دهد تا با دو فیل پرقدرت بر f7 و g7 بتازد.",
+      "strategicIdeasEn": "Keep Black's king trapped in the center with Bc4, Qb3, and Re1.",
+      "strategicIdeasFa": "نگه داشتن شاه سیاه در مرکز با Bc4، Qb3 و Re1.",
+      "mainMoves": "1.e4 e5 2.d4 exd4 3.c3",
+      "variations": [
+        {"nameEn": "Double Pawn Sacrifice", "nameFa": "قربانی دو پیاده", "moves": "3...dxc3 4.Bc4 cxb2 5.Bxb2"}
+      ],
+      "difficulty": "BEGINNER"
+    },
+    {
+      "id": "smith_morra_gambit",
+      "categoryId": "gambits",
+      "ecoCode": "B21",
+      "nameEn": "Smith-Morra Gambit",
+      "nameFa": "گامبی اسمیت-مورا",
+      "historyEn": "Popularized by Pierre Morra and Ken Smith as a fearless anti-Sicilian weapon packed with open-file sacrifices.",
+      "historyFa": "توسط پیر مورا و کن اسمیت به عنوان سلاحی بی‌باک در برابر دفاع سیسیلی با قربانی‌های ستون باز محبوب شد.",
+      "descriptionEn": "White offers the c-pawn to get open c- and d-files, effortless piece development, and crushing tactical shots on e6 and d5.",
+      "descriptionFa": "سفید پیاده c را می‌بخشد تا ستون‌های باز c و d و حملات کوبنده به e6 و d5 به دست آورد.",
+      "strategicIdeasEn": "Place rooks on c1 and d1, bishop on c4, and strike with Nd5 or Nxe6 sacrifices.",
+      "strategicIdeasFa": "استقرار رخ‌ها در c1 و d1، فیل در c4 و قربانی‌های Nd5 یا Nxe6.",
+      "mainMoves": "1.e4 c5 2.d4 cxd4 3.c3",
+      "variations": [
+        {"nameEn": "Accepted Main Line", "nameFa": "شاخه پذیرفته‌شده", "moves": "3...dxc3 4.Nxc3 Nc6 5.Nf3"},
+        {"nameEn": "Chicago Defense", "nameFa": "دفاع شیکاگو", "moves": "5...e6 6.Bc4 d6 7.O-O a6"}
+      ],
+      "difficulty": "INTERMEDIATE"
+    },
+    {
+      "id": "blackmar_diemer",
+      "categoryId": "gambits",
+      "ecoCode": "D00",
+      "nameEn": "Blackmar-Diemer Gambit",
+      "nameFa": "گامبی بلکمار-دیمر",
+      "historyEn": "Developed by Armand Blackmar and Emil Joseph Diemer for rapid f-file attacks after 1.d4 d5 2.e4.",
+      "historyFa": "توسعه‌یافته توسط آرماند بلکمار و امیل یوزف دیمر برای حملات سریع در ستون f.",
+      "descriptionEn": "White sacrifices the e4 pawn and follows up with f3, opening the f-file for rooks and queenside castling attacks.",
+      "descriptionFa": "سفید پیاده e4 را قربانی می‌دهد و با f3 ستون f را برای حمله و قلعه بزرگ می‌گشاید.",
+      "strategicIdeasEn": "Castle queenside, pile up on f7, and set the famous Halosar Trap with Bg5/Qxf3.",
+      "strategicIdeasFa": "قلعه بزرگ، فشار بر f7 و اجرای تله مشهور هالوسار با Bg5 و Qxf3.",
+      "mainMoves": "1.d4 d5 2.e4 dxe4 3.Nc3 Nf6 4.f3",
+      "variations": [
+        {"nameEn": "Halosar Trap", "nameFa": "تله هالوسار", "moves": "4...exf3 5.Qxf3 Qxd4"},
+        {"nameEn": "Ryder Gambit", "nameFa": "گامبی رایدر", "moves": "4...exf3 5.Qxf3"}
+      ],
+      "difficulty": "INTERMEDIATE"
+    },
+    {
+      "id": "stafford_gambit",
+      "categoryId": "gambits",
+      "ecoCode": "C42",
+      "nameEn": "Stafford Gambit",
+      "nameFa": "گامبی استافورد",
+      "historyEn": "Named after correspondence master Joseph Stafford (1950), notorious for ferocious f2 and g4 mating traps.",
+      "historyFa": "به نام استاد شطرنج مکاتبه‌ای جوزف استافورد (۱۹۵۰)؛ مشهور به تله‌های مرگبار مات روی f2 و g4.",
+      "descriptionEn": "Black sacrifices a pawn in the Petrov move order to open diagonals for both bishops and launch relentless tactical tricks.",
+      "descriptionFa": "سیاه در ترتیب دفاع پتروف یک پیاده می‌بخشد تا قطرهای دو فیل را بگشاید و ترفندهای پی‌درپی بسازد.",
+      "strategicIdeasEn": "Target f2 with ...Bc5 and ...Ng4, decoy the queen on d1 with ...Bg4, or set up queen-sacrifice mates.",
+      "strategicIdeasFa": "هدف‌گیری f2 با ...Bc5 و ...Ng4 و منحرف کردن وزیر با ...Bg4.",
+      "mainMoves": "1.e4 e5 2.Nf3 Nf6 3.Nxe5 Nc6",
+      "variations": [
+        {"nameEn": "5.d3 Pin Trap", "nameFa": "تله آچمز 5.d3", "moves": "4.Nxc6 dxc6 5.d3 Bc5"},
+        {"nameEn": "5.Nc3 Queen Decoy", "nameFa": "تله انحراف وزیر 5.Nc3", "moves": "4.Nxc6 dxc6 5.Nc3 Bc5"}
+      ],
+      "difficulty": "BEGINNER"
+    },
+    {
+      "id": "evans_gambit",
+      "categoryId": "gambits",
+      "ecoCode": "C51–C52",
+      "nameEn": "Evans Gambit",
+      "nameFa": "گامبی ایوانز",
+      "historyEn": "Invented by Captain William Davies Evans in 1827 and immortalized in Anderssen's Evergreen Game (1852).",
+      "historyFa": "ابداع کاپیتان ویلیام دیویس ایوانز در ۱۸۲۷ و جاودانه‌شده در «بازی همیشه سبز» آندرسن (۱۸۵۲).",
+      "descriptionEn": "White sacrifices the b4 pawn to gain tempos on Black's c5-bishop and build a massive c3-d4 center.",
+      "descriptionFa": "سفید پیاده b4 را قربانی می‌دهد تا با تمپ بر فیل c5، مرکز نیرومند c3-d4 بسازد.",
+      "strategicIdeasEn": "Castle swiftly, play Qb3/Ba3 to freeze Black's king in the center, and attack f7.",
+      "strategicIdeasFa": "قلعه سریع، جلوگیری از قلعه سیاه با Ba3 و حمله به f7.",
+      "mainMoves": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.b4",
+      "variations": [
+        {"nameEn": "Accepted Classical", "nameFa": "ایوانز پذیرفته‌شده کلاسیک", "moves": "4...Bxb4 5.c3 Ba5"},
+        {"nameEn": "Compromised Defense", "nameFa": "دفاع مصالحه‌شده", "moves": "4...Bxb4 5.c3 Ba5 6.d4 exd4"}
+      ],
+      "difficulty": "INTERMEDIATE"
+    },
+    {
+      "id": "latvian_elephant",
+      "categoryId": "gambits",
+      "ecoCode": "C40",
+      "nameEn": "Latvian & Elephant Gambits",
+      "nameFa": "گامبی لتونی و گامبی فیل",
+      "historyEn": "Explosive 2nd-move gambits analyzed by Gioachino Greco (1620s) and Latvian master Karlis Betins.",
+      "historyFa": "گامبی‌های انفجاری حرکت دوم، تحلیل‌شده توسط جواکینو گرکو (دهه ۱۶۲۰) و استاد لتونیایی کارلیس بتینس.",
+      "descriptionEn": "Risky countergambits on move 2 (2...f5 or 2...d5) that lead to wild tactics—and catastrophic refutations if Black mistimes them.",
+      "descriptionFa": "ضدگامبی‌های پرریسک در حرکت دوم (2...f5 یا 2...d5) که در صورت اشتباه زمانی به فاجعه می‌انجامند.",
+      "strategicIdeasEn": "White exploits the weakened e8-h5 diagonal or open e-file with Nxe5 and Bc4/Qe2.",
+      "strategicIdeasFa": "سفید از قطر تضعیف‌شده e8-h5 یا ستون باز e با Nxe5 و Qe2 بهره می‌برد.",
+      "mainMoves": "1.e4 e5 2.Nf3 f5 / d5",
+      "variations": [
+        {"nameEn": "Latvian Gambit", "nameFa": "گامبی لتونی", "moves": "2...f5 3.Nxe5"},
+        {"nameEn": "Elephant Gambit", "nameFa": "گامبی فیل", "moves": "2...d5 3.exd5"}
+      ],
+      "difficulty": "INTERMEDIATE"
+    },
+    {
+      "id": "scholars_fools",
+      "categoryId": "special_openings",
+      "ecoCode": "C20",
+      "nameEn": "Fool's & Scholar's Mate Systems",
+      "nameFa": "مات احمق و مات چوپان",
+      "historyEn": "The two foundational checkmate patterns taught to every chess player since the birth of modern chess, illustrating f2/f7 vulnerability.",
+      "historyFa": "دو الگوی بنیادین کیش‌ومات که از آغاز شطرنج مدرن به هر بازیکنی آموزش داده می‌شود تا آسیب‌پذیری f2 و f7 را بشناسد.",
+      "descriptionEn": "Early queen sorties (2.Qh5 or 2.Bc4) targeting f7—and how careless defenses allow instant mate or how overeager attacks backfire.",
+      "descriptionFa": "خروج زودهنگام وزیر برای هدف‌گیری f7؛ هم مات سریع در برابر دفاع غلط و هم تنبیه حمله عجولانه.",
+      "strategicIdeasEn": "Defend e5 before f7, watch the e1-h4/e8-h5 diagonals, and punish premature queen raids.",
+      "strategicIdeasFa": "ابتدا دفاع از e5 و سپس f7، مراقبت از قطر e8-h5 و تنبیه یورش‌های زودرس وزیر.",
+      "mainMoves": "1.e4 e5 2.Qh5 / 1.f3 e5 2.g4",
+      "variations": [
+        {"nameEn": "Fool's Mate", "nameFa": "مات احمق", "moves": "1.f3 e5 2.g4?? Qh4#"},
+        {"nameEn": "Scholar's Mate", "nameFa": "مات چوپان", "moves": "1.e4 e5 2.Qh5 Nc6 3.Bc4 Nf6?? 4.Qxf7#"},
+        {"nameEn": "Wayward Queen Trap", "nameFa": "تله وزیر سرگردان", "moves": "1.e4 e5 2.Qh5 g6?? 3.Qxe5+"}
+      ],
+      "difficulty": "BEGINNER"
+    },
+    {
+      "id": "polish_opening",
+      "categoryId": "special_openings",
+      "ecoCode": "A00",
+      "nameEn": "Polish Opening (Orangutan)",
+      "nameFa": "گشایش لهستانی (اورانگوتان)",
+      "historyEn": "Famously played by Savielly Tartakower in New York 1924 after visiting the Bronx Zoo's orangutan exhibit.",
+      "historyFa": "توسط ساولی تارتاکوور در نیویورک ۱۹۲۴ پس از بازدید از اورانگوتان باغ‌وحش برانکس نام‌گذاری شد.",
+      "descriptionEn": "1.b4 launches a flank surprise, aiming for Bb2 and long-diagonal traps on e5, g7, and h8.",
+      "descriptionFa": "1.b4 غافلگیری جناحی است که با Bb2 تله‌های قطر بزرگ روی e5، g7 و h8 می‌سازد.",
+      "strategicIdeasEn": "Bait Black into defending e5 with ...Bxb4 or ...Bd6 and strike g7/h8.",
+      "strategicIdeasFa": "فریب سیاه روی خانه e5 و ضربه زدن به g7 و h8.",
+      "mainMoves": "1.b4",
+      "variations": [
+        {"nameEn": "1...e5 Outpost Trap", "nameFa": "تله پیاده e5", "moves": "1...e5 2.Bb2 Bxb4 3.Bxe5"}
+      ],
+      "difficulty": "BEGINNER"
+    },
+    {
+      "id": "owens_defense",
+      "categoryId": "special_openings",
+      "ecoCode": "B00",
+      "nameEn": "Owen's Defense",
+      "nameFa": "دفاع اوون",
+      "historyEn": "Named after 19th-century English clergyman and master John Owen, who defeated Paul Morphy with it in 1858.",
+      "historyFa": "به نام استاد انگلیسی قرن نوزدهم جان اوون که در ۱۸۵۸ با همین دفاع پل مورفی را شکست داد.",
+      "descriptionEn": "Black plays 1...b6 to snipe at e4 with ...Bb7, creating wild opposite-diagonal traps such as the notorious Matovsky Trap.",
+      "descriptionFa": "سیاه با 1...b6 و ...Bb7 به e4 حمله می‌کند که به تله‌های قطری هیجان‌انگیز مانند تله ماتوفسکی می‌انجامد.",
+      "strategicIdeasEn": "White must guard e4 while eyeing the weakened kingside dark squares if Black plays ...f5.",
+      "strategicIdeasFa": "سفید ضمن دفاع از e4 به خانه‌های سیاه جناح شاه در صورت ...f5 چشم می‌دوزد.",
+      "mainMoves": "1.e4 b6",
+      "variations": [
+        {"nameEn": "Matovsky Trap", "nameFa": "تله ماتوفسکی", "moves": "2.d4 Bb7 3.Bd3 f5?!"}
+      ],
+      "difficulty": "BEGINNER"
+    },
+    {
+      "id": "nimzowitsch_defense",
+      "categoryId": "special_openings",
+      "ecoCode": "B00",
+      "nameEn": "Nimzowitsch Defense",
+      "nameFa": "دفاع نیمزوویچ",
+      "historyEn": "Created by Aron Nimzowitsch to provoke White's center into advancing prematurely before attacking it.",
+      "historyFa": "ابداع آرون نیمزوویچ برای تحریک مرکز سفید به پیشروی زودرس و سپس حمله به آن.",
+      "descriptionEn": "1...Nc6 invites 2.d4 or 2.Nf3, leading to tricky tactical lines like the Colorado Gambit and Kennedy Variation.",
+      "descriptionFa": "1...Nc6 سفید را به 2.d4 یا 2.Nf3 دعوت می‌کند و شاخه‌های تاکتیکی چون گامبی کلرادو را می‌سازد.",
+      "strategicIdeasEn": "Use rapid piece play and ...d5/...f5 counterstrikes against White's center.",
+      "strategicIdeasFa": "بهره‌گیری از تحرک سوارها و ضدحمله‌های ...d5 و ...f5.",
+      "mainMoves": "1.e4 Nc6",
+      "variations": [
+        {"nameEn": "Colorado Gambit", "nameFa": "گامبی کلرادو", "moves": "2.Nf3 f5"},
+        {"nameEn": "Kennedy Variation", "nameFa": "واریانت کندی", "moves": "2.d4 e5"}
+      ],
+      "difficulty": "INTERMEDIATE"
+    },
+    {
+      "id": "grob_attack",
+      "categoryId": "special_openings",
+      "ecoCode": "A00",
+      "nameEn": "Grob's Attack",
+      "nameFa": "حمله گراب",
+      "historyEn": "Analyzed extensively by Swiss IM Henri Grob (1904–1974), an eccentric flank gambit with venomous queen and bishop traps.",
+      "historyFa": "تحلیل‌شده توسط استاد بین‌المللی سوئیسی هنری گراب؛ گامبی جناحی عجیب با تله‌های زهرآگین وزیر و فیل.",
+      "descriptionEn": "1.g4 weakens White's kingside recklessly, yet lures greedy 2...Bxg4 captures into the famous Grob Spike trap.",
+      "descriptionFa": "1.g4 جناح شاه را تضعیف می‌کند اما گرفتن حریصانه پیاده g4 را به تله مشهور گراب می‌کشاند.",
+      "strategicIdeasEn": "Target b7 and c8 with Bg2 and c4-Qb3, or punish White's exposed king with ...e5 and ...Qh4.",
+      "strategicIdeasFa": "هدف‌گیری b7 با Bg2 و Qb3 یا تنبیه شاه بی‌پناه سفید با ...e5 و ...Qh4.",
+      "mainMoves": "1.g4",
+      "variations": [
+        {"nameEn": "Grob Gambit Accepted", "nameFa": "گامبی گراب پذیرفته‌شده", "moves": "1...d5 2.Bg2 Bxg4 3.c4"}
+      ],
+      "difficulty": "INTERMEDIATE"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "ChessTrap",
+  "description": "Complete offline bilingual encyclopedia of chess openings and verified tactical traps with interactive chessboard training.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
