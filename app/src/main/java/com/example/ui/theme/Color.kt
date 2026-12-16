@@ -2,34 +2,42 @@ package com.example.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-// Core ChessTrap Palette: Dark Navy, Metallic Gold, Deep Red, Ivory White & Light Gray
-val NavyDeep = Color(0xFF0B1320)
-val NavySurface = Color(0xFF111C30)
-val NavyCard = Color(0xFF17253D)
-val NavyElevated = Color(0xFF1E304F)
-val NavyOutline = Color(0xFF2D4268)
+// Dark Charcoal + Forest Green + Lime Green Chess Academy Palette
+val NavyDeep = Color(0xFF121316)          // Primary Charcoal Background
+val NavySurface = Color(0xFF181A1E)       // Secondary Surface
+val NavyCard = Color(0xFF1E2025)          // Card Container
+val NavyElevated = Color(0xFF282B33)      // Chips & Elevated Controls
+val NavyOutline = Color(0xFF30343D)       // Subtle Dark Border
 
-val GoldMetallic = Color(0xFFD4AF37)
-val GoldBright = Color(0xFFF3D574)
-val GoldMuted = Color(0xFF8C7122)
-val GoldContainer = Color(0xFF2E2610)
+val GoldMetallic = Color(0xFF81B64C)      // Primary Chess Lime Green
+val GoldBright = Color(0xFF9FD366)        // Bright Lime Accent
+val GoldMuted = Color(0xFF1C5B31)         // Deep Forest Green
+val GoldContainer = Color(0xFF154324)     // Forest Green Card / Callout Container
+
+val ForestGreenHeroStart = Color(0xFF1E6134)
+val ForestGreenHeroEnd = Color(0xFF144223)
+val CreamCtaBg = Color(0xFFEEF2DF)
+val CreamCtaText = Color(0xFF15381F)
+
+val BlushBadgeBg = Color(0xFFFCE8EC)
+val BlushBadgeText = Color(0xFF8C1D2F)
 
 val DeepRed = Color(0xFFB91C26)
-val DeepRedBright = Color(0xFFE04F58)
-val DeepRedContainer = Color(0xFF3B1318)
+val DeepRedBright = Color(0xFFEF6B73)
+val DeepRedContainer = Color(0xFF35171C)
 
-val IvoryWhite = Color(0xFFF8FAFC)
-val LightGrayText = Color(0xFFCBD5E1)
-val MutedSlateText = Color(0xFF94A3B8)
+val IvoryWhite = Color(0xFFF5F6F7)
+val LightGrayText = Color(0xFFC8CDD6)
+val MutedSlateText = Color(0xFF8E95A2)
 
-val EmeraldUnlocked = Color(0xFF22C55E)
-val EmeraldContainer = Color(0xFF103320)
+val EmeraldUnlocked = Color(0xFF81B64C)
+val EmeraldContainer = Color(0xFF163D22)
 
-// Chessboard Colors
-val BoardLightSquare = Color(0xFFEBDCCB)
-val BoardDarkSquare = Color(0xFF2B4162)
-val BoardBorderGold = Color(0xFFA3842C)
-val BoardHighlightGold = Color(0x66D4AF37)
-val BoardSelectedGold = Color(0x80F3D574)
-val BoardCheckRed = Color(0xB3B91C26)
-val BoardLegalDot = Color(0x99111C30)
+// Classic Green & Cream Chessboard Colors
+val BoardLightSquare = Color(0xFFEEEED2)
+val BoardDarkSquare = Color(0xFF769656)
+val BoardBorderGold = Color(0xFF2B2F37)
+val BoardHighlightGold = Color(0x99BACA44)
+val BoardSelectedGold = Color(0xB8BACA44)
+val BoardCheckRed = Color(0xB3D32F2F)
+val BoardLegalDot = Color(0x551A2414)

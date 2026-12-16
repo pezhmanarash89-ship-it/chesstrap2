@@ -88,10 +88,9 @@ fun InteractiveChessboard(
             modifier = modifier
                 .fillMaxWidth()
                 .aspectRatio(1f)
-                .clip(RoundedCornerShape(14.dp))
-                .border(2.dp, BoardBorderGold, RoundedCornerShape(14.dp))
+                .clip(RoundedCornerShape(10.dp))
+                .border(1.dp, BoardBorderGold, RoundedCornerShape(10.dp))
                 .background(NavyCard)
-                .padding(4.dp)
         ) {
             Column(
                 modifier = Modifier
@@ -277,3 +276,57 @@ fun InteractiveChessboard(
         )
     }
 }
+
+/**
+ * Compact, non-interactive mini chessboard preview used on featured opening cards.
+ */
+@Composable
+fun MiniChessboardPreview(
+    boardState: ChessBoardState,
+    modifier: Modifier = Modifier
+) {
+    CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
+        Column(
+            modifier = modifier
+                .aspectRatio(1f)
+                .clip(RoundedCornerShape(8.dp))
+                .border(1.dp, BoardBorderGold, RoundedCornerShape(8.dp))
+        ) {
+            for (visualRow in 0 until 8) {
+                val rank = 7 - visualRow
+                Row(
+                    modifier = Modifier
+                        .weight(1f)
+                        .fillMaxWidth()
+                ) {
+                    for (file in 0 until 8) {
+                        val sq = Square(file, rank)
+                        val isLight = (file + rank) % 2 == 1
+                        val isLastMove = boardState.lastMove?.let { it.from == sq || it.to == sq } == true
+                        val piece = boardState.pieceAt(sq)
+                        val baseColor = if (isLight) BoardLightSquare else BoardDarkSquare
+                        Box(
+                            modifier = Modifier
+                                .weight(1f)
+                                .aspectRatio(1f)
+                                .background(baseColor)
+                                .then(
+                                    if (isLastMove) Modifier.background(BoardHighlightGold)
+                                    else Modifier
+                                ),
+                            contentAlignment = Alignment.Center
+                        ) {
+                            if (piece != null) {
+                                ChessPieceGraphic(
+                                    piece = piece,
+                                    modifier = Modifier.fillMaxSize(0.86f)
+                                )
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+

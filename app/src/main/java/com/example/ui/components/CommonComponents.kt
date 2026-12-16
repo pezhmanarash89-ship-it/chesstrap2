@@ -165,23 +165,23 @@ fun DifficultyBadge(
     modifier: Modifier = Modifier
 ) {
     val label = if (language == AppLanguage.FA) difficulty.labelFa else difficulty.labelEn
-    val (bg, fg) = when (difficulty) {
-        DifficultyLevel.BEGINNER -> EmeraldContainer to EmeraldUnlocked
-        DifficultyLevel.INTERMEDIATE -> GoldContainer to GoldBright
-        DifficultyLevel.ADVANCED -> DeepRedContainer to DeepRedBright
+    val (bg, fg, borderAlpha) = when (difficulty) {
+        DifficultyLevel.BEGINNER -> Triple(EmeraldContainer, GoldBright, 0.45f)
+        DifficultyLevel.INTERMEDIATE -> Triple(Color(0xFF332914), Color(0xFFF3C95D), 0.45f)
+        DifficultyLevel.ADVANCED -> Triple(com.example.ui.theme.BlushBadgeBg, com.example.ui.theme.BlushBadgeText, 0.0f)
     }
     Surface(
         modifier = modifier,
         color = bg,
         shape = RoundedCornerShape(8.dp),
-        border = BorderStroke(1.dp, fg.copy(alpha = 0.35f))
+        border = if (borderAlpha > 0f) BorderStroke(1.dp, fg.copy(alpha = borderAlpha)) else null
     ) {
         Text(
             text = label,
             style = MaterialTheme.typography.labelSmall,
             color = fg,
-            fontWeight = FontWeight.SemiBold,
-            modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
+            fontWeight = FontWeight.Bold,
+            modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp)
         )
     }
 }

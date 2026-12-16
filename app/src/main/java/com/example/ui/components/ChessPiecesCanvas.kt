@@ -35,9 +35,9 @@ fun ChessPieceGraphic(
     modifier: Modifier = Modifier
 ) {
     Canvas(modifier = modifier) {
-        val fillColor = if (piece.color == PieceColor.WHITE) Color(0xFFFDF8EE) else Color(0xFF131D31)
-        val strokeColor = if (piece.color == PieceColor.WHITE) Color(0xFF1A2740) else GoldMetallic
-        val accentColor = if (piece.color == PieceColor.WHITE) GoldMetallic else GoldBright
+        val fillColor = if (piece.color == PieceColor.WHITE) Color(0xFFFFFDF6) else Color(0xFF38322C)
+        val strokeColor = if (piece.color == PieceColor.WHITE) Color(0xFF2B2723) else Color(0xFF171412)
+        val accentColor = if (piece.color == PieceColor.WHITE) Color(0xFF5A5248) else Color(0xFFD6CEC0)
         drawChessPiece(piece.type, fillColor, strokeColor, accentColor)
     }
 }
@@ -231,7 +231,7 @@ fun CategoryChessIllustration(
     Canvas(modifier = modifier.size(54.dp)) {
         val w = size.width
         val h = size.height
-        // Mini 2x2 chessboard backdrop
+        // Mini 2x2 green & cream chessboard backdrop
         val sq = w * 0.44f
         val left = (w - sq * 2f) / 2f
         val top = (h - sq * 2f) / 2f
@@ -241,13 +241,13 @@ fun CategoryChessIllustration(
             size = Size(sq * 2f + 6f, sq * 2f + 6f),
             cornerRadius = CornerRadius(12f, 12f)
         )
-        drawRect(NavySurface, Offset(left, top), Size(sq, sq))
-        drawRect(tint.copy(alpha = 0.22f), Offset(left + sq, top), Size(sq, sq))
-        drawRect(tint.copy(alpha = 0.22f), Offset(left, top + sq), Size(sq, sq))
-        drawRect(NavySurface, Offset(left + sq, top + sq), Size(sq, sq))
+        drawRect(Color(0xFF769656).copy(alpha = 0.55f), Offset(left, top), Size(sq, sq))
+        drawRect(Color(0xFFEEEED2).copy(alpha = 0.25f), Offset(left + sq, top), Size(sq, sq))
+        drawRect(Color(0xFFEEEED2).copy(alpha = 0.25f), Offset(left, top + sq), Size(sq, sq))
+        drawRect(Color(0xFF769656).copy(alpha = 0.55f), Offset(left + sq, top + sq), Size(sq, sq))
 
-        val fill = if (isDarkAccent) NavyDeep else IvoryWhite
-        val stroke = if (isDarkAccent) GoldBright else NavyDeep
+        val fill = if (isDarkAccent) Color(0xFF38322C) else Color(0xFFFFFDF6)
+        val stroke = if (isDarkAccent) Color(0xFFD6CEC0) else Color(0xFF2B2723)
         drawChessPiece(pieceType, fill, stroke, tint)
     }
 }

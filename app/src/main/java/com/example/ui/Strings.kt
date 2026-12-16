@@ -77,13 +77,26 @@ data class LocalizedStrings(
     val backLabel: String,
     val favoriteLabel: String,
     val languageToggleLabel: String,
-    val offlineReadyBadge: String
+    val offlineReadyBadge: String,
+    val quickAccessTitle: String,
+    val progressSummaryTitle: String,
+    val studiedTrapsCount: (Int, Int) -> String,
+    val masteredTrapsCount: (Int, Int) -> String,
+    val featuredOpeningTitle: String,
+    val continueOpeningPrefix: String,
+    val practiceOnBoard: String,
+    val moveByMoveNoteTitle: String,
+    val tapPiecesToExploreHint: String,
+    val moveAndTurnStatus: (Int, String) -> String,
+    val mainLineLabel: String,
+    val openingsTabLabel: String,
+    val trapsTabLabel: String
 )
 
 fun stringsFor(language: AppLanguage): LocalizedStrings = when (language) {
     AppLanguage.EN -> LocalizedStrings(
         appTitle = "ChessTrap",
-        appSubtitle = "Grandmaster Encyclopedia of Openings & Tactical Traps",
+        appSubtitle = "Learn classic openings move by move, master tactical traps, and practice on an interactive board.",
         searchOpeningsPlaceholder = "Search openings by name or ECO...",
         openingCategoriesTitle = "Opening Classifications",
         openingsCountLabel = { "$it Openings" },
@@ -156,12 +169,25 @@ fun stringsFor(language: AppLanguage): LocalizedStrings = when (language) {
         backLabel = "Back",
         favoriteLabel = "Favorite",
         languageToggleLabel = "فارسی",
-        offlineReadyBadge = "100% Offline"
+        offlineReadyBadge = "100% Offline",
+        quickAccessTitle = "Quick Access",
+        progressSummaryTitle = "Your Progress",
+        studiedTrapsCount = { studied, total -> "Studied Traps: $studied/$total" },
+        masteredTrapsCount = { mastered, total -> "Mastered: $mastered/$total" },
+        featuredOpeningTitle = "Featured Opening",
+        continueOpeningPrefix = "Explore Opening:",
+        practiceOnBoard = "Practice on Board",
+        moveByMoveNoteTitle = "Move-by-Move Study",
+        tapPiecesToExploreHint = "Tap pieces on the board to test ideas, or select a variation below.",
+        moveAndTurnStatus = { moveNum, side -> "Move $moveNum • $side to move" },
+        mainLineLabel = "Main Line",
+        openingsTabLabel = "Openings",
+        trapsTabLabel = "Traps"
     )
 
     AppLanguage.FA -> LocalizedStrings(
         appTitle = "چس‌ترپ",
-        appSubtitle = "دانشنامه جامع گشایش‌ها و تله‌های تاکتیکی شطرنج",
+        appSubtitle = "گشایش‌های کلاسیک را حرکت‌به‌حرکت بیاموزید، تله‌های معروف را بشناسید و روی صفحه تعاملی تمرین کنید.",
         searchOpeningsPlaceholder = "جستجوی گشایش با نام یا کد ECO...",
         openingCategoriesTitle = "طبقه‌بندی گشایش‌های شطرنج",
         openingsCountLabel = { "$it گشایش" },
@@ -234,6 +260,19 @@ fun stringsFor(language: AppLanguage): LocalizedStrings = when (language) {
         backLabel = "بازگشت",
         favoriteLabel = "علاقه‌مندی",
         languageToggleLabel = "EN",
-        offlineReadyBadge = "کاملاً آفلاین"
+        offlineReadyBadge = "کاملاً آفلاین",
+        quickAccessTitle = "دسترسی سریع",
+        progressSummaryTitle = "خلاصه پیشرفت شما",
+        studiedTrapsCount = { studied, total -> "تله‌های مطالعه‌شده: $studied/$total" },
+        masteredTrapsCount = { mastered, total -> "تسلط کامل: $mastered/$total" },
+        featuredOpeningTitle = "گشایش پیشنهادی",
+        continueOpeningPrefix = "ادامه یادگیری:",
+        practiceOnBoard = "تمرین روی صفحه",
+        moveByMoveNoteTitle = "توضیح حرکت‌به‌حرکت",
+        tapPiecesToExploreHint = "برای آزمایش ایده‌ها روی مهره‌ها ضربه بزنید یا واریانت زیر را انتخاب کنید.",
+        moveAndTurnStatus = { moveNum, side -> "حرکت $moveNum • نوبت $side" },
+        mainLineLabel = "شاخه اصلی",
+        openingsTabLabel = "گشایش‌ها",
+        trapsTabLabel = "تله‌ها"
     )
 }

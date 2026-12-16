@@ -32,7 +32,7 @@ class ChessTrapUiTest {
         }
 
         // Verify Home displays ChessTrap and Open Games category (scroll LazyColumn if below fold)
-        composeRule.onNodeWithText("ChessTrap").assertIsDisplayed()
+        composeRule.onAllNodesWithText("ChessTrap")[0].assertIsDisplayed()
         composeRule.onNodeWithTag("home_screen_list")
             .performScrollToNode(hasTestTag("category_card_open_games"))
         composeRule.onNodeWithTag("category_card_open_games").assertIsDisplayed()
@@ -44,14 +44,14 @@ class ChessTrapUiTest {
         composeRule.waitUntil(timeoutMillis = 5_000) {
             composeRule.onAllNodesWithText("چس‌ترپ").fetchSemanticsNodes().isNotEmpty()
         }
-        composeRule.onNodeWithText("چس‌ترپ").assertIsDisplayed()
+        composeRule.onAllNodesWithText("چس‌ترپ")[0].assertIsDisplayed()
 
         // Toggle back to English
         composeRule.onNodeWithTag("language_toggle_button").performClick()
         composeRule.waitUntil(timeoutMillis = 5_000) {
             composeRule.onAllNodesWithText("ChessTrap").fetchSemanticsNodes().isNotEmpty()
         }
-        composeRule.onNodeWithText("ChessTrap").assertIsDisplayed()
+        composeRule.onAllNodesWithText("ChessTrap")[0].assertIsDisplayed()
 
         // Navigate Home -> Activation screen -> test invalid code -> test valid code ("880")
         composeRule.onNodeWithTag("home_screen_list")
@@ -100,6 +100,11 @@ class ChessTrapUiTest {
         composeRule.waitUntil(timeoutMillis = 5_000) {
             composeRule.onAllNodesWithTag("opening_detail_list").fetchSemanticsNodes().isNotEmpty()
         }
+        composeRule.onNodeWithTag("opening_detail_list")
+            .performScrollToNode(hasTestTag("opening_interactive_chessboard"))
+        composeRule.onNodeWithTag("opening_interactive_chessboard").assertIsDisplayed()
+        composeRule.onNodeWithTag("opening_board_next_button").performScrollTo().performClick()
+
         composeRule.onNodeWithTag("opening_detail_list")
             .performScrollToNode(hasTestTag("trap_card_trap_open_blackburne_shilling"))
         composeRule.onNodeWithTag("trap_card_trap_open_blackburne_shilling").performClick()

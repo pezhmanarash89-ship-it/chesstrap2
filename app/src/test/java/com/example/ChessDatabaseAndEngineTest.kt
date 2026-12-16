@@ -65,6 +65,8 @@ class ChessDatabaseAndEngineTest {
             assertTrue("Opening ${op.id} missing FA name", op.nameFa.isNotBlank())
             assertTrue("Opening ${op.id} missing EN history", op.historyEn.isNotBlank())
             assertTrue("Opening ${op.id} missing FA history", op.historyFa.isNotBlank())
+            val playedMain = ChessEngine.playOpeningLine(op.mainMoves)
+            assertTrue("Opening ${op.id} mainMoves failed to play legally: ${op.mainMoves}", playedMain.isNotEmpty())
         }
 
         val trapFiles = context.assets.list("traps")?.sorted()?.filter { it.endsWith(".json") }.orEmpty()

@@ -106,12 +106,23 @@ fun ChessTrapApp(viewModel: ChessTrapViewModel) {
                         .padding(outerPadding)
                 ) {
                     composable(ChessTrapRoutes.HOME) {
+                        val featuredOpening = remember(allOpenings) {
+                            allOpenings.firstOrNull { it.id == "slav_defense" }
+                                ?: allOpenings.firstOrNull { it.id == "italian_game" }
+                                ?: allOpenings.firstOrNull()
+                        }
+                        val studiedCount = remember(allTraps) { allTraps.count { it.isStudied } }
+                        val masteredCount = remember(allTraps) { allTraps.count { it.isPracticed } }
+
                         HomeScreen(
                             categories = categories,
                             homeQuery = homeQuery,
                             matchingOpenings = matchingHomeOpenings,
+                            featuredOpening = featuredOpening,
                             totalOpeningsCount = allOpenings.size,
                             totalTrapsCount = allTraps.size,
+                            studiedTrapsCount = studiedCount,
+                            masteredTrapsCount = masteredCount,
                             isPremiumActivated = isPremiumActivated,
                             language = language,
                             strings = strings,

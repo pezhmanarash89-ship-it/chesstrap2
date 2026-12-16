@@ -650,4 +650,66 @@ object ChessEngine {
             results
         }
     }
+
+    /**
+     * Parses human-readable opening notation (e.g. "1.d4 d5 2.c4 c6" or "3...a6 4.Ba4 Nf6")
+     * into individual SAN tokens. If an alternative line is separated by '/', uses the first branch.
+     */
+    fun extractSanTokens(notation: String): List<String> {
+        val primaryBranch = notation.substringBefore('/').trim()
+        if (primaryBranch.isEmpty()) return emptyList()
+        val rawTokens = primaryBranch.split(Regex("\\s+"))
+        val sans = mutableListOf<String>()
+        val moveNumRegex = Regex("^\\d+\\.{1,3}$")
+        val attachedNumRegex = Regex("^\\d+\\.{1,3}(.+)$")
+        for (tok in rawTokens) {
+            val cleaned = tok.trim()
+            if (cleaned.isEmpty() || moveNumRegex.matches(cleaned)) continue
+            val match = attachedNumRegex.matchEntire(cleaned)
+            val san = match?.groupValues?.get(1) ?: cleaned
+            if (san.isNotBlank() && san !in setOf("...", "*", "1-0", "0-1", "1/2-1/2")) {
+                sans.add(san)
+            }
+        }
+        return sans
+    }
+
+    /**
+     * Plays an opening's main line or a variation line starting from the standard position.
+     * For variations starting mid-line (e.g. "3...a6 4.Ba4"), automatically prepends the
+     * matching prefix from mainMoves.
+     */
+    fun playOpeningLine(mainMovesNotation: String, variationNotation: String? = null): List<PlayedMoveResult> {
+        val mainTokens = extractSanTokens(mainMovesNotation)
+        if (variationNotation.isNullOrBlank()) {
+            return playSanSequence(STANDARD_FEN, mainTokens).getOrElse { emptyList() }
+        }
+
+        val primaryVar = variationNotation.substringBefore('/').trim()
+        val varTokens = extractSanTokens(primaryVar)
+        if (varTokens.isEmpty()) {
+            return playSanSequence(STANDARD_FEN, mainTokens).getOrElse { emptyList() }
+        }
+
+        val startMatch = Regex("^(\\d+)(\\.{1,3})").find(primaryVar)
+        val combined = if (startMatch != null) {
+            val moveNum = startMatch.groupValues[1].toIntOrNull() ?: 1
+            val isBlack = startMatch.groupValues[2].length >= 3
+            val startPly = ((moveNum - 1) * 2 + if (isBlack) 1 else 0).coerceAtLeast(0)
+            if (startPly == 0) {
+                varTokens
+            } else if (startPly <= mainTokens.size) {
+                mainTokens.take(startPly) + varTokens
+            } else {
+                mainTokens + varTokens
+            }
+        } else {
+            varTokens
+        }
+
+        return playSanSequence(STANDARD_FEN, combined).getOrNull()
+            ?: playSanSequence(STANDARD_FEN, varTokens).getOrNull()
+            ?: playSanSequence(STANDARD_FEN, mainTokens).getOrElse { emptyList() }
+    }
 }
+
