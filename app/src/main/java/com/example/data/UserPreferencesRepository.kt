@@ -22,10 +22,8 @@ class UserPreferencesRepository(private val context: Context) {
         val SEED_VERSION = intPreferencesKey("seed_version")
     }
 
-    val isPremiumActivated: Flow<Boolean> =
-        context.chessTrapDataStore.data.map { prefs ->
-            prefs[Keys.IS_PREMIUM_ACTIVATED] ?: false
-        }
+    // Premium access is granted only after a verified Bazaar purchase/restore.
+    val isPremiumActivated: Flow<Boolean> = kotlinx.coroutines.flow.flowOf(false)
 
     val appLanguage: Flow<AppLanguage> =
         context.chessTrapDataStore.data.map { prefs ->
