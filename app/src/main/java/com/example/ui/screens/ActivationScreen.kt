@@ -20,7 +20,6 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import com.example.ui.ActivationUiState
 import com.example.ui.LocalizedStrings
 import com.example.ui.components.ChessTrapTopBar
 import com.example.ui.theme.GoldBright
@@ -34,11 +33,8 @@ import com.example.ui.theme.NavyOutline
 @Composable
 fun ActivationScreen(
     isPremiumActivated: Boolean,
-    activationState: ActivationUiState,
     strings: LocalizedStrings,
     onBack: () -> Unit,
-    onActivate: (String) -> Unit,
-    onInputEdited: () -> Unit,
     modifier: Modifier = Modifier
 ) {
     Scaffold(
