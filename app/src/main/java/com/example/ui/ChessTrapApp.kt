@@ -59,7 +59,6 @@ fun ChessTrapApp(viewModel: ChessTrapViewModel) {
     val searchFilters by viewModel.searchFilters.collectAsStateWithLifecycle()
     val filteredTraps by viewModel.filteredTraps.collectAsStateWithLifecycle()
     val isPremiumActivated by viewModel.isPremiumActivated.collectAsStateWithLifecycle()
-    val activationState by viewModel.activationState.collectAsStateWithLifecycle()
     val importStatus by viewModel.importStatus.collectAsStateWithLifecycle()
 
     val strings = remember(language) { stringsFor(language) }
@@ -138,7 +137,6 @@ fun ChessTrapApp(viewModel: ChessTrapViewModel) {
                                 navController.navigate(ChessTrapRoutes.SEARCH)
                             },
                             onOpenActivation = {
-                                viewModel.resetActivationFeedback()
                                 navController.navigate(ChessTrapRoutes.ACTIVATION)
                             },
                             onImportJsonClick = {
@@ -212,7 +210,6 @@ fun ChessTrapApp(viewModel: ChessTrapViewModel) {
                             onMarkStudied = viewModel::markStudied,
                             onMarkPracticed = viewModel::markPracticed,
                             onNavigateToActivation = {
-                                viewModel.resetActivationFeedback()
                                 navController.navigate(ChessTrapRoutes.ACTIVATION)
                             }
                         )
@@ -236,11 +233,8 @@ fun ChessTrapApp(viewModel: ChessTrapViewModel) {
                     composable(ChessTrapRoutes.ACTIVATION) {
                         ActivationScreen(
                             isPremiumActivated = isPremiumActivated,
-                            activationState = activationState,
                             strings = strings,
-                            onBack = { navController.popBackStack() },
-                            onActivate = viewModel::activateCode,
-                            onInputEdited = viewModel::resetActivationFeedback
+                            onBack = { navController.popBackStack() }
                         )
                     }
                 }
