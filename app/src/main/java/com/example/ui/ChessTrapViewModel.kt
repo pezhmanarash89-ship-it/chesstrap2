@@ -145,16 +145,6 @@ class ChessTrapViewModel(application: Application) : AndroidViewModel(applicatio
         }
     }
 
-    fun activateCode(code: String) {
-        viewModelScope.launch {
-            val ok = repository.activateWithCode(code)
-            _activationState.value = if (ok) ActivationUiState.Success else ActivationUiState.Error
-        }
-    }
-
-    fun resetActivationFeedback() {
-        _activationState.value = ActivationUiState.Idle
-    }
 
     fun toggleFavorite(trapId: String) {
         viewModelScope.launch {
