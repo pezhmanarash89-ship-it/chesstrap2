@@ -298,17 +298,6 @@ class ChessTrapRepository(
         )
     }
 
-    suspend fun activateWithCode(enteredCode: String): Boolean {
-        val trimmed = enteredCode.trim()
-        val expected = AppAccessConfig.PREMIUM_ACTIVATION_CODE.trim()
-        return if (trimmed.isNotEmpty() && trimmed == expected) {
-            prefs.setPremiumActivated(true)
-            true
-        } else {
-            false
-        }
-    }
-
     suspend fun setLanguage(language: AppLanguage) {
         prefs.setAppLanguage(language)
     }
