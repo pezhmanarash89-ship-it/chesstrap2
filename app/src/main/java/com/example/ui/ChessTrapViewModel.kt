@@ -37,12 +37,6 @@ data class SearchFilterState(
     val favoritesOnly: Boolean = false
 )
 
-sealed class ActivationUiState {
-    data object Idle : ActivationUiState()
-    data object Error : ActivationUiState()
-    data object Success : ActivationUiState()
-}
-
 class ChessTrapViewModel(application: Application) : AndroidViewModel(application) {
     private val database = ChessTrapDatabase.getInstance(application)
     private val prefs = UserPreferencesRepository(application)
@@ -112,9 +106,6 @@ class ChessTrapViewModel(application: Application) : AndroidViewModel(applicatio
                 matchesQuery && matchesDiff && matchesTheme && matchesSide && matchesAccess && matchesFav
             }
         }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
-
-    private val _activationState = MutableStateFlow<ActivationUiState>(ActivationUiState.Idle)
-    val activationState: StateFlow<ActivationUiState> = _activationState.asStateFlow()
 
     private val _importStatus = MutableStateFlow<String?>(null)
     val importStatus: StateFlow<String?> = _importStatus.asStateFlow()
